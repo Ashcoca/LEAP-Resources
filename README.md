@@ -1,8 +1,11 @@
 # LEAP-Resources
 Resources for the LEAP cohort
 
-### EXERCISES
-- **[SQL Injection and DB Security](https://01e5b9k72q-8765.hosted.obvious.ai/)**
+## EXERCISES
+- **[Pokemon EDA](https://github.com/Ashcoca/LEAP-Resources/tree/main/Sprint7-Python/pokemon-EDA)**
+
+#### Completed
+- [SQL Injection and DB Security](https://01e5b9k72q-8765.hosted.obvious.ai/)
 - [Angular Testing Demo and Exercise](https://github.com/Ashcoca/angular-testing-playwright)
 - [RBAC Exercise](https://github.com/Ashcoca/RBAC-Exercise)
 

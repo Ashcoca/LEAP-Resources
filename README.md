@@ -2,18 +2,24 @@
 Resources for the LEAP cohort
 
 ## EXERCISES
-- **[Pokemon EDA](https://github.com/Ashcoca/LEAP-Resources/tree/main/Sprint7-Python/pokemon-EDA)**
+- [Kafka Machine](https://www.conduktor.io/kafka-machine)
+- [Kafka Is Fun](https://kafkaisfun.dev/simulate)
 
 #### Completed
 - [SQL Injection and DB Security](https://01e5b9k72q-8765.hosted.obvious.ai/)
 - [Angular Testing Demo and Exercise](https://github.com/Ashcoca/angular-testing-playwright)
 - [RBAC Exercise](https://github.com/Ashcoca/RBAC-Exercise)
+- [Pokemon EDA](https://github.com/Ashcoca/LEAP-Resources/tree/main/Sprint7-Python/pokemon-EDA)
+
+## Kafka
+- [Kafka Visualization](https://softwaremill.com/kafka-visualisation/)
+- 
 
 ## Reading
 - [https://javujavichi.medium.com/what-is-domain-centric-architecture-e030e609c401](https://javujavichi.medium.com/what-is-domain-centric-architecture-e030e609c401)
 
 ### Books
-- [The Phoenix Project](https://www.amazon.com/clp/0988262592) - Maybe the best book ever written on DevOps, IT and the complexities of working on a large, very messy project that is dealing with extreme scope creep. Told like a story and very engaging. Something to keep on your radar and read a few years into your career.
+- [The Phoenix Project](https://www.amazon.com/clp/0988262592) - Maybe the best book ever written on DevOps, IT and the complexities of working on a large,  messy project as well as dealing with extreme scope creep. Told like a story and very engaging. Something to keep on your radar and read a few years into your career. You might also check out the Unicorn Project, which is more about a startup and greenfield project, but I expect that the Phoenix Project will resonate 
 
 
 ## Git

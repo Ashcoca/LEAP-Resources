@@ -11,6 +11,8 @@
 - [ ] Shwarma Stop
 - [x] Chengdu 7
 - [ ] Swag Got (or something like that, it's spicy)
+- [x] N.C. Seafood Restaurant at the Farmers Market
+- [x] Flying Biscuit Cafe
 
 ## Coffee
 
@@ -20,3 +22,6 @@
 - [ ] Cup of Joe
 - [ ] Drift Coffee
 - [ ] Bean Trader
+
+## Ice Cream / Pastries
+- [x] Andias 

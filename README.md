@@ -76,7 +76,7 @@ curl -H "X-Api-Key: $FNX_API_KEY" "https://api.fauxnance.neueda.com/v1/symbols?m
 `q`: symbol prefix, for example `AA`
 `limit`: default `50`, max `200`
 `cursor`: pass back the `cursor` from the previous response; keep going until it is `null`
-```
+
 
 ## TDD
 - [TDD FizzBuzz Exercise](https://github.com/Ashcoca/fizzbuzztdd/tree/main)

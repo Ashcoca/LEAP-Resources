@@ -1,0 +1,128 @@
+[
+  {
+    "symbol": "X:ADA-USD",
+    "name": "Cardano USD",
+    "type": "crypto",
+    "exchange": "CRYPTO",
+    "market": "CRYPTO",
+    "currency": "USD",
+    "active": true
+  },
+  {
+    "symbol": "X:AVAX-USD",
+    "name": "Avalanche USD",
+    "type": "crypto",
+    "exchange": "CRYPTO",
+    "market": "CRYPTO",
+    "currency": "USD",
+    "active": true
+  },
+  {
+    "symbol": "X:BCH-USD",
+    "name": "Bitcoin Cash USD",
+    "type": "crypto",
+    "exchange": "CRYPTO",
+    "market": "CRYPTO",
+    "currency": "USD",
+    "active": true
+  },
+  {
+    "symbol": "X:BNB-USD",
+    "name": "BNB USD",
+    "type": "crypto",
+    "exchange": "CRYPTO",
+    "market": "CRYPTO",
+    "currency": "USD",
+    "active": true
+  },
+  {
+    "symbol": "X:BTC-EUR",
+    "name": "Bitcoin EUR",
+    "type": "crypto",
+    "exchange": "CRYPTO",
+    "market": "CRYPTO",
+    "currency": "EUR",
+    "active": true
+  },
+  {
+    "symbol": "X:BTC-INR",
+    "name": "Bitcoin INR",
+    "type": "crypto",
+    "exchange": "CRYPTO",
+    "market": "CRYPTO",
+    "currency": "INR",
+    "active": true
+  },
+  {
+    "symbol": "X:BTC-USD",
+    "name": "Bitcoin USD",
+    "type": "crypto",
+    "exchange": "CRYPTO",
+    "market": "CRYPTO",
+    "currency": "USD",
+    "active": true
+  },
+  {
+    "symbol": "X:DOGE-USD",
+    "name": "Dogecoin USD",
+    "type": "crypto",
+    "exchange": "CRYPTO",
+    "market": "CRYPTO",
+    "currency": "USD",
+    "active": true
+  },
+  {
+    "symbol": "X:DOT-USD",
+    "name": "Polkadot USD",
+    "type": "crypto",
+    "exchange": "CRYPTO",
+    "market": "CRYPTO",
+    "currency": "USD",
+    "active": true
+  },
+  {
+    "symbol": "X:ETH-USD",
+    "name": "Ethereum USD",
+    "type": "crypto",
+    "exchange": "CRYPTO",
+    "market": "CRYPTO",
+    "currency": "USD",
+    "active": true
+  },
+  {
+    "symbol": "X:LINK-USD",
+    "name": "Chainlink USD",
+    "type": "crypto",
+    "exchange": "CRYPTO",
+    "market": "CRYPTO",
+    "currency": "USD",
+    "active": true
+  },
+  {
+    "symbol": "X:LTC-USD",
+    "name": "Litecoin USD",
+    "type": "crypto",
+    "exchange": "CRYPTO",
+    "market": "CRYPTO",
+    "currency": "USD",
+    "active": true
+  },
+  {
+    "symbol": "X:SOL-USD",
+    "name": "Solana USD",
+    "type": "crypto",
+    "exchange": "CRYPTO",
+    "market": "CRYPTO",
+    "currency": "USD",
+    "active": true
+  },
+  {
+    "symbol": "X:XRP-USD",
+    "name": "XRP USD",
+    "type": "crypto",
+    "exchange": "CRYPTO",
+    "market": "CRYPTO",
+    "currency": "USD",
+    "active": true
+  }
+]

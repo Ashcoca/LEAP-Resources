@@ -1,0 +1,74 @@
+[
+  {
+    "symbol": "FX:AUDUSD",
+    "name": "AUD/USD",
+    "type": "fx",
+    "exchange": "FX",
+    "market": "FX",
+    "currency": "USD",
+    "active": true
+  },
+  {
+    "symbol": "FX:CADUSD",
+    "name": "CAD/USD",
+    "type": "fx",
+    "exchange": "FX",
+    "market": "FX",
+    "currency": "USD",
+    "active": true
+  },
+  {
+    "symbol": "FX:CHFUSD",
+    "name": "CHF/USD",
+    "type": "fx",
+    "exchange": "FX",
+    "market": "FX",
+    "currency": "USD",
+    "active": true
+  },
+  {
+    "symbol": "FX:EURUSD",
+    "name": "EUR/USD",
+    "type": "fx",
+    "exchange": "FX",
+    "market": "FX",
+    "currency": "USD",
+    "active": true
+  },
+  {
+    "symbol": "FX:GBPUSD",
+    "name": "GBP/USD",
+    "type": "fx",
+    "exchange": "FX",
+    "market": "FX",
+    "currency": "USD",
+    "active": true
+  },
+  {
+    "symbol": "FX:JPYUSD",
+    "name": "JPY/USD",
+    "type": "fx",
+    "exchange": "FX",
+    "market": "FX",
+    "currency": "USD",
+    "active": true
+  },
+  {
+    "symbol": "FX:NZDUSD",
+    "name": "NZD/USD",
+    "type": "fx",
+    "exchange": "FX",
+    "market": "FX",
+    "currency": "USD",
+    "active": true
+  },
+  {
+    "symbol": "FX:USDINR",
+    "name": "USD/INR",
+    "type": "fx",
+    "exchange": "FX",
+    "market": "FX",
+    "currency": "INR",
+    "active": true
+  }
+]

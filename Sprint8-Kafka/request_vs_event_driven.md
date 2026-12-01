@@ -1,9 +1,5 @@
 # Request-Driven vs. Event-Driven Communication
 
-*A training guide with real-world examples and practice scenarios*
-
----
-
 ## 1. The Core Idea
 
 | | Request-Driven | Event-Driven |

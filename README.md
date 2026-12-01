@@ -61,17 +61,21 @@ API URL: https://api.fauxnance.neueda.com
 #### Query For Instruments
 ```bash
 GET: /v1/symbols
+```
 
-Example:
+**Example:**
+
+```
 curl -H "X-Api-Key: $FNX_API_KEY" "https://api.fauxnance.neueda.com/v1/symbols?market=US&limit=200"
+```
 
-Query Params:
-market: US, IN, FX, CRYPTO
-type: equity, etf, fx, crypto
-exchange: exact match, for example NSE or BSE
-q: symbol prefix, for example AA
-limit: default 50, max 200
-cursor: pass back the cursor from the previous response; keep going until it is null
+**Query Params:**
+`market`: `US`, `IN`, `FX`, `CRYPTO`
+`type`: `equity`, `etf`, `fx`, `crypto`
+`exchange`: exact match, for example `NSE` or `BSE`
+`q`: symbol prefix, for example `AA`
+`limit`: default `50`, max `200`
+`cursor`: pass back the `cursor` from the previous response; keep going until it is `null`
 ```
 
 ## TDD

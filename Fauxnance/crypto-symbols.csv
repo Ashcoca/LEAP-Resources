@@ -1,0 +1,15 @@
+symbol,name,type,exchange,market,currency,active
+X:ADA-USD,Cardano USD,crypto,CRYPTO,CRYPTO,USD,True
+X:AVAX-USD,Avalanche USD,crypto,CRYPTO,CRYPTO,USD,True
+X:BCH-USD,Bitcoin Cash USD,crypto,CRYPTO,CRYPTO,USD,True
+X:BNB-USD,BNB USD,crypto,CRYPTO,CRYPTO,USD,True
+X:BTC-EUR,Bitcoin EUR,crypto,CRYPTO,CRYPTO,EUR,True
+X:BTC-INR,Bitcoin INR,crypto,CRYPTO,CRYPTO,INR,True
+X:BTC-USD,Bitcoin USD,crypto,CRYPTO,CRYPTO,USD,True
+X:DOGE-USD,Dogecoin USD,crypto,CRYPTO,CRYPTO,USD,True
+X:DOT-USD,Polkadot USD,crypto,CRYPTO,CRYPTO,USD,True
+X:ETH-USD,Ethereum USD,crypto,CRYPTO,CRYPTO,USD,True
+X:LINK-USD,Chainlink USD,crypto,CRYPTO,CRYPTO,USD,True
+X:LTC-USD,Litecoin USD,crypto,CRYPTO,CRYPTO,USD,True
+X:SOL-USD,Solana USD,crypto,CRYPTO,CRYPTO,USD,True
+X:XRP-USD,XRP USD,crypto,CRYPTO,CRYPTO,USD,True

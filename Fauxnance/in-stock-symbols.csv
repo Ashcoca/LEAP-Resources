@@ -1,0 +1,39 @@
+symbol,name,type,exchange,market,currency,active
+ADANIPORTS.NS,Adani Ports and Special Economic Zone Limited,equity,NSE,IN,INR,True
+ASIANPAINT.NS,Asian Paints Limited,equity,NSE,IN,INR,True
+AXISBANK.BO,Axis Bank Limited,equity,BSE,IN,INR,True
+AXISBANK.NS,Axis Bank Limited,equity,NSE,IN,INR,True
+BAJFINANCE.BO,Bajaj Finance Limited,equity,BSE,IN,INR,True
+BAJFINANCE.NS,Bajaj Finance Limited,equity,NSE,IN,INR,True
+BHARTIARTL.NS,Bharti Airtel Limited,equity,NSE,IN,INR,True
+ETERNAL.BO,Eternal Limited,equity,BSE,IN,INR,True
+ETERNAL.NS,Eternal Limited,equity,NSE,IN,INR,True
+HDFCBANK.BO,HDFC Bank Limited,equity,BSE,IN,INR,True
+HDFCBANK.NS,HDFC Bank Limited,equity,NSE,IN,INR,True
+HINDUNILVR.NS,Hindustan Unilever Limited,equity,NSE,IN,INR,True
+ICICIBANK.BO,ICICI Bank Limited,equity,BSE,IN,INR,True
+ICICIBANK.NS,ICICI Bank Limited,equity,NSE,IN,INR,True
+INFY.BO,Infosys Limited,equity,BSE,IN,INR,True
+INFY.NS,Infosys Limited,equity,NSE,IN,INR,True
+ITC.BO,ITC Limited,equity,BSE,IN,INR,True
+ITC.NS,ITC Limited,equity,NSE,IN,INR,True
+KOTAKBANK.BO,Kotak Mahindra Bank Limited,equity,BSE,IN,INR,True
+KOTAKBANK.NS,Kotak Mahindra Bank Limited,equity,NSE,IN,INR,True
+LICI.NS,Life Insurance Corporation of India,equity,NSE,IN,INR,True
+LT.BO,Larsen & Toubro Limited,equity,BSE,IN,INR,True
+LT.NS,Larsen & Toubro Limited,equity,NSE,IN,INR,True
+MARUTI.BO,Maruti Suzuki India Limited,equity,BSE,IN,INR,True
+MARUTI.NS,Maruti Suzuki India Limited,equity,NSE,IN,INR,True
+META.BO,String Metaverse Limited,equity,BSE,IN,INR,True
+NTPC.NS,NTPC Limited,equity,NSE,IN,INR,True
+RELIANCE.BO,Reliance Industries Limited,equity,BSE,IN,INR,True
+RELIANCE.NS,Reliance Industries Limited,equity,NSE,IN,INR,True
+SBIN.BO,State Bank of India,equity,BSE,IN,INR,True
+SBIN.NS,State Bank of India,equity,NSE,IN,INR,True
+SUNPHARMA.NS,Sun Pharmaceutical Industries Limited,equity,NSE,IN,INR,True
+TATASTEEL.BO,Tata Steel Limited,equity,BSE,IN,INR,True
+TCS.BO,Tata Consultancy Services Limited,equity,BSE,IN,INR,True
+TCS.NS,Tata Consultancy Services Limited,equity,NSE,IN,INR,True
+TITAN.NS,Titan Company Limited,equity,NSE,IN,INR,True
+ULTRACEMCO.NS,UltraTech Cement Limited,equity,NSE,IN,INR,True
+WIPRO.NS,Wipro Limited,equity,NSE,IN,INR,True

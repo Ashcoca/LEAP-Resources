@@ -1,0 +1,9 @@
+symbol,name,type,exchange,market,currency,active
+FX:AUDUSD,AUD/USD,fx,FX,FX,USD,True
+FX:CADUSD,CAD/USD,fx,FX,FX,USD,True
+FX:CHFUSD,CHF/USD,fx,FX,FX,USD,True
+FX:EURUSD,EUR/USD,fx,FX,FX,USD,True
+FX:GBPUSD,GBP/USD,fx,FX,FX,USD,True
+FX:JPYUSD,JPY/USD,fx,FX,FX,USD,True
+FX:NZDUSD,NZD/USD,fx,FX,FX,USD,True
+FX:USDINR,USD/INR,fx,FX,FX,INR,True

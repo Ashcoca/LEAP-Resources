@@ -1,0 +1,1112 @@
+symbol,name,type,exchange,market,currency,active
+A,"Agilent Technologies, Inc.",equity,NYSE,US,USD,True
+AA,Alcoa Corporation,equity,NYSE,US,USD,True
+AACPW,Apogee Acquisition Corp,equity,NasdaqGM,US,USD,True
+AAP,"Advance Auto Parts, Inc.",equity,NYSE,US,USD,True
+AAPL,Apple Inc.,equity,NasdaqGS,US,USD,True
+AARD,"Aardvark Therapeutics, Inc.",equity,NasdaqGS,US,USD,True
+AARTY,Airtel Africa Plc,equity,OTC Markets OTCPK,US,USD,True
+AAXBF,AirAsia Group Berhad,equity,OTC Markets OTCPK,US,USD,True
+ABBV,AbbVie Inc.,equity,NYSE,US,USD,True
+ABNB,"Airbnb, Inc.",equity,NasdaqGS,US,USD,True
+ABT,Abbott Laboratories,equity,NYSE,US,USD,True
+ACDC,ProFrac Holding Corp.,equity,NasdaqGS,US,USD,True
+ACGL,Arch Capital Group Ltd.,equity,NasdaqGS,US,USD,True
+ACN,Accenture plc,equity,NYSE,US,USD,True
+ACYQ,FT Vest Autocallable Barrier & High Income ETF,etf,NYSEArca,US,USD,True
+ADBE,Adobe Inc.,equity,NasdaqGS,US,USD,True
+ADI,"Analog Devices, Inc.",equity,NasdaqGS,US,USD,True
+ADM,Archer-Daniels-Midland Company,equity,NYSE,US,USD,True
+ADP,"Automatic Data Processing, Inc.",equity,NasdaqGS,US,USD,True
+ADSK,"Autodesk, Inc.",equity,NasdaqGS,US,USD,True
+ADTC,"Advanced Deposition Technologies, Inc.",equity,OTC Markets OTCPK,US,USD,True
+ADTTF,Advantest Corporation,equity,OTC Markets OTCPK,US,USD,True
+ADWYF,Adways Inc.,equity,OTC Markets OTCPK,US,USD,True
+AEE,Ameren Corporation,equity,NYSE,US,USD,True
+AEP,"American Electric Power Company, Inc.",equity,NasdaqGS,US,USD,True
+AES,The AES Corporation,equity,NYSE,US,USD,True
+AEUSF,Active Energy Group Plc,equity,OTC Markets OTCPK,US,USD,True
+AEUXF,Atomic Eagle Limited,equity,OTC Markets OTCQX,US,USD,True
+AFGVY,Agfa-Gevaert NV,equity,OTC Markets OTCPK,US,USD,True
+AFL,Aflac Incorporated,equity,NYSE,US,USD,True
+AGG,iShares Core U.S. Aggregate Bond ETF,etf,NYSEArca,US,USD,True
+AGH,AGH,equity,NasdaqGM,US,USD,True
+AHOAS,"Arrived Homes, LLC",etf,OTC Markets OTCPK,US,USD,True
+AHRFS,"Arrived Homes 3, Llc",etf,OTC Markets OTCPK,US,USD,True
+AHWVS,"Arrived Homes, LLC",etf,OTC Markets OTCPK,US,USD,True
+AIG,"American International Group, Inc.",equity,NYSE,US,USD,True
+AIMFF,Aimia Inc.,equity,OTC Markets OTCPK,US,USD,True
+AIO,Virtus Artificial Intelligence & Technology Opportunities Fund,equity,NYSE,US,USD,True
+AIZ,"Assurant, Inc.",equity,NYSE,US,USD,True
+AJG,Arthur J. Gallagher & Co.,equity,NYSE,US,USD,True
+AKAM,"Akamai Technologies, Inc.",equity,NasdaqGS,US,USD,True
+AKAN,Akanda Corp.,equity,NasdaqCM,US,USD,True
+ALB,Albemarle Corporation,equity,NYSE,US,USD,True
+ALGN,"Align Technology, Inc.",equity,NasdaqGS,US,USD,True
+ALL,The Allstate Corporation,equity,NYSE,US,USD,True
+ALLE,Allegion plc,equity,NYSE,US,USD,True
+ALSAF,Alpha Star Acquisition Corporation,equity,OTC Markets OTCID,US,USD,True
+ALT,"Altimmune, Inc.",equity,NasdaqGM,US,USD,True
+AM,Antero Midstream Corporation,equity,NYSE,US,USD,True
+AMA,Defiance Daily Target 2X Long AMAT ETF,etf,NasdaqGM,US,USD,True
+AMAT,"Applied Materials, Inc.",equity,NasdaqGS,US,USD,True
+AMBFF,Ambu A/S,equity,OTC Markets OTCPK,US,USD,True
+AMCCF,Amcor plc,equity,OTC Markets OTCPK,US,USD,True
+AMCR,Amcor plc,equity,NYSE,US,USD,True
+AMD,"Advanced Micro Devices, Inc.",equity,NasdaqGS,US,USD,True
+AME,"AMETEK, Inc.",equity,NYSE,US,USD,True
+AMGN,Amgen Inc.,equity,NasdaqGS,US,USD,True
+AMIGF,Admiral Group plc,equity,OTC Markets OTCPK,US,USD,True
+AMIH,American International Holdings Corp.,equity,OTC Markets OTCPK,US,USD,True
+AMP,"Ameriprise Financial, Inc.",equity,NYSE,US,USD,True
+AMT,American Tower Corporation,equity,NYSE,US,USD,True
+AMX,"América Móvil, S.A.B. de C.V.",equity,NYSE,US,USD,True
+AMZN,"Amazon.com, Inc.",equity,NasdaqGS,US,USD,True
+ANET,"Arista Networks, Inc.",equity,NYSE,US,USD,True
+ANT,"Anthropic, PBC",equity,NasdaqGS,US,USD,True
+AOBI,"American Oriental Bioengineering, Inc.",equity,OTC Markets OTCPK,US,USD,True
+AON,Aon plc,equity,NYSE,US,USD,True
+AOS,A. O. Smith Corporation,equity,NYSE,US,USD,True
+AP,Ampco-Pittsburgh Corporation,equity,NYSE,US,USD,True
+APA,APA Corporation,equity,NasdaqGS,US,USD,True
+APCB,ActivePassive Core Bond ETF,etf,NYSEArca,US,USD,True
+APD,"Air Products and Chemicals, Inc.",equity,NYSE,US,USD,True
+APH,Amphenol Corporation,equity,NYSE,US,USD,True
+APHU,T-Rex 2x Long Aph Daily Target ETF,etf,Cboe US,US,USD,True
+APMCU,AmperCap Acquisition Company,equity,NasdaqGM,US,USD,True
+APMNF,Northmark Metals Corp.,equity,OTC Markets OTCPK,US,USD,True
+APMU,ActivePassive Intermediate Municipal Bond ETF,etf,NYSEArca,US,USD,True
+APO,"Apollo Global Management, Inc.",equity,NYSE,US,USD,True
+APP,AppLovin Corporation,equity,NasdaqGS,US,USD,True
+APTV,Aptiv PLC,equity,NYSE,US,USD,True
+ARE,"Alexandria Real Estate Equities, Inc.",equity,NYSE,US,USD,True
+ARES,Ares Management Corporation,equity,NYSE,US,USD,True
+AROW,Arrow Financial Corporation,equity,NasdaqGS,US,USD,True
+ARR,"ARMOUR Residential REIT, Inc.",equity,NYSE,US,USD,True
+ARVUS,"Arrived Homes 3, Llc",etf,OTC Markets OTCPK,US,USD,True
+ASB,Associated Banc-Corp,equity,NYSE,US,USD,True
+ASNS,"Actelis Networks, Inc.",equity,OTC Markets OTCQB,US,USD,True
+ATGAF,AltaGas Ltd.,equity,OTC Markets OTCID,US,USD,True
+ATO,Atmos Energy Corporation,equity,NYSE,US,USD,True
+ATTOF,Atento S.A.,equity,OTC Markets OTCPK,US,USD,True
+ATUSF,Altius Minerals Corporation,equity,OTC Markets OTCQX,US,USD,True
+AUGO,Aura Minerals Inc.,equity,NasdaqGS,US,USD,True
+AURT,"Attune RTD, Inc",equity,OTC Markets OTCPK,US,USD,True
+AVB,AvalonBay Communities Inc,equity,NYSE,US,USD,True
+AVGO,Broadcom Inc.,equity,NasdaqGS,US,USD,True
+AVHNF,Ackermans & Van Haaren NV,equity,OTC Markets OTCPK,US,USD,True
+AVY,Avery Dennison Corporation,equity,NYSE,US,USD,True
+AWF,AllianceBernstein Global High Income Fund,equity,NYSE,US,USD,True
+AWINW,AERWINS Technologies Inc.,equity,NasdaqGM,US,USD,True
+AWK,"American Water Works Company, Inc.",equity,NYSE,US,USD,True
+AXON,"Axon Enterprise, Inc.",equity,NasdaqGS,US,USD,True
+AXP,American Express Company,equity,NYSE,US,USD,True
+AYA,Aya Gold & Silver Inc.,equity,NasdaqGS,US,USD,True
+AZO,"AutoZone, Inc.",equity,NYSE,US,USD,True
+B,Barrick Mining Corporation,equity,NYSE,US,USD,True
+BA,The Boeing Company,equity,NYSE,US,USD,True
+BABA,Alibaba Group Holding Limited,equity,NYSE,US,USD,True
+BAC,Bank of America Corporation,equity,NYSE,US,USD,True
+BACC,Blue Acquisition Corp.,equity,NasdaqGM,US,USD,True
+BALL,Ball Corporation,equity,NYSE,US,USD,True
+BAX,Baxter International Inc.,equity,NYSE,US,USD,True
+BBY,"Best Buy Co., Inc.",equity,NYSE,US,USD,True
+BCEFF,BCE Inc.,equity,OTC Markets OTCPK,US,USD,True
+BCEXF,BCE Inc.,equity,OTC Markets OTCPK,US,USD,True
+BCO,The Brink's Company,equity,NYSE,US,USD,True
+BCYIF,iShares Public Limited Company - iShares Core FTSE 100 UCITS ETF,etf,OTC Markets OTCPK,US,USD,True
+BDX,"Becton, Dickinson and Company",equity,NYSE,US,USD,True
+BECEF,BCE Inc.,equity,OTC Markets OTCPK,US,USD,True
+BEN,Franklin Templeton Inc.,equity,NYSE,US,USD,True
+BEPI,Brookfield BRP Holdings (Canada,equity,NYSE,US,USD,True
+BF.B,Brown-Forman Corporation,equity,NYSE,US,USD,True
+BFH,"Bread Financial Holdings, Inc.",equity,NYSE,US,USD,True
+BFLR,"BlueFlare, Inc.",equity,NasdaqCM,US,USD,True
+BG,Bunge Global SA,equity,NYSE,US,USD,True
+BGB,Blackstone Strategic Credit 2027 Term Fund,equity,NYSE,US,USD,True
+BGLC,BioNexus Gene Lab Corp.,equity,NasdaqCM,US,USD,True
+BH,Biglari Holdings Inc.,equity,NYSE,US,USD,True
+BHCCF,Benchmark Holdings plc,equity,OTC Markets OTCPK,US,USD,True
+BHDG,Nicholas Bitcoin Tail ETF,etf,NasdaqGM,US,USD,True
+BIIB,Biogen Inc.,equity,NasdaqGS,US,USD,True
+BIMI,BIMI Holdings Inc.,equity,OTC Markets OTCPK,US,USD,True
+BIOYF,BioSyent Inc.,equity,OTC Markets OTCPK,US,USD,True
+BIT,BlackRock Multi-Sector Income Trust,equity,NYSE,US,USD,True
+BKNG,Booking Holdings Inc.,equity,NasdaqGS,US,USD,True
+BKR,Baker Hughes Company,equity,NasdaqGS,US,USD,True
+BKZHY,Erste Bank Polska S.A.,equity,OTC Markets OTCPK,US,USD,True
+BLDR,"Builders FirstSource, Inc.",equity,NYSE,US,USD,True
+BLEVF,Beleave Inc.,etf,OTC Markets OTCPK,US,USD,True
+BLGFF,Baillie Gifford US Growth Trust PLC,equity,OTC Markets OTCPK,US,USD,True
+BLK,"BlackRock, Inc.",equity,NYSE,US,USD,True
+BMRN,BioMarin Pharmaceutical Inc.,equity,NasdaqGS,US,USD,True
+BMY,Bristol-Myers Squibb Company,equity,NYSE,US,USD,True
+BND,Vanguard Total Bond Market Index Fund ETF Shares,etf,NasdaqGM,US,USD,True
+BNHUF,Bonheur ASA,equity,OTC Markets OTCPK,US,USD,True
+BNY,The Bank of New York Mellon Corporation,equity,NYSE,US,USD,True
+BOLD,"Boundless Bio, Inc.",equity,NasdaqGS,US,USD,True
+BPH,BP p.l.c. ADRhedged,etf,NYSEArca,US,USD,True
+BR,"Broadridge Financial Solutions, Inc.",equity,NYSE,US,USD,True
+BRAGF,BAUER Aktiengesellschaft,equity,OTC Markets OTCPK,US,USD,True
+BRAXF,Braxia Scientific Corp.,equity,OTC Markets OTCPK,US,USD,True
+BRCTF,BioArctic AB (publ),equity,OTC Markets OTCPK,US,USD,True
+BRIOF,Magna Terra Minerals Inc.,equity,OTC Markets OTCPK,US,USD,True
+BRK-B,Berkshire Hathaway Inc.,equity,NYSE,US,USD,True
+BRK.B,Berkshire Hathaway Inc.,equity,NYSE,US,USD,True
+BRO,"Brown & Brown, Inc.",equity,NYSE,US,USD,True
+BROGF,Brooge Energy Limited,equity,OTC Markets OTCPK,US,USD,True
+BRRLY,Barry Callebaut AG,equity,OTC Markets OTCPK,US,USD,True
+BRTHY,"Brother Industries, Ltd.",equity,OTC Markets OTCPK,US,USD,True
+BRTMW,B&R Technology Merger Corp.,equity,NasdaqGM,US,USD,True
+BSAA,BEST SPAC I Acquisition Corp.,equity,NasdaqCM,US,USD,True
+BSX,Boston Scientific Corporation,equity,NYSE,US,USD,True
+BTC,Grayscale Bitcoin Mini Trust ETF,etf,NYSEArca,US,USD,True
+BTQ,BTQ Technologies Corp.,equity,NasdaqGM,US,USD,True
+BTSBF,Betsson AB (publ),equity,OTC Markets OTCPK,US,USD,True
+BUIL,Rebuild America ETF,etf,Cboe US,US,USD,True
+BUKS,Butler National Corporation,equity,OTC Markets OTCQX,US,USD,True
+BVRXF,Bellavista Resources Limited,equity,OTC Markets OTCQX,US,USD,True
+BWET,Breakwave Tanker Shipping ETF,etf,NYSEArca,US,USD,True
+BX,Blackstone Inc.,equity,NYSE,US,USD,True
+BXP,"BXP, Inc.",equity,NYSE,US,USD,True
+BZLFY,Bunzl plc,equity,OTC Markets OTCPK,US,USD,True
+BZRD,"Blubuzzard, Inc.",equity,OTC Markets OTCID,US,USD,True
+C,Citigroup Inc.,equity,NYSE,US,USD,True
+CAAP,Corporación América Airports S.A.,equity,NYSE,US,USD,True
+CAG,"Conagra Brands, Inc.",equity,NYSE,US,USD,True
+CAH,"Cardinal Health, Inc.",equity,NYSE,US,USD,True
+CAIB,"California International Bank, N.A.",equity,OTC Markets OTCID,US,USD,True
+CARR,Carrier Global Corporation,equity,NYSE,US,USD,True
+CASY,"Casey's General Stores, Inc.",equity,NasdaqGS,US,USD,True
+CAT,Caterpillar Inc.,equity,NYSE,US,USD,True
+CATG,Leverage Shares 2X Long CAT Daily ETF,etf,Cboe US,US,USD,True
+CATL,Catalyst Acquisition Corp.,equity,NasdaqGM,US,USD,True
+CB,Chubb Limited,equity,NYSE,US,USD,True
+CBBHF,Cobalt Blue Holdings Limited,equity,OTC Markets OTCID,US,USD,True
+CBLNF,Mersen S.A.,equity,OTC Markets OTCPK,US,USD,True
+CBOE,"Cboe Global Markets, Inc.",equity,Cboe US,US,USD,True
+CBRE,"CBRE Group, Inc.",equity,NYSE,US,USD,True
+CBRZ,Tradr 2X Short CBRS Daily ETF,etf,Cboe US,US,USD,True
+CCI,Crown Castle Inc.,equity,NYSE,US,USD,True
+CCL,Carnival Corporation Ltd.,equity,NYSE,US,USD,True
+CCOEF,"Capcom Co., Ltd.",equity,OTC Markets OTCPK,US,USD,True
+CDNS,"Cadence Design Systems, Inc.",equity,NasdaqGS,US,USD,True
+CDW,CDW Corporation,equity,NasdaqGS,US,USD,True
+CEG,Constellation Energy Corporation,equity,NasdaqGS,US,USD,True
+CEJOF,Cresco Ltd.,equity,OTC Markets OTCPK,US,USD,True
+CETX,"Cemtrex, Inc.",equity,NasdaqCM,US,USD,True
+CF,"CF Industries Holdings, Inc.",equity,NYSE,US,USD,True
+CFG,"Citizens Financial Group, Inc.",equity,NYSE,US,USD,True
+CFIGF,Challenger Limited,equity,OTC Markets OTCPK,US,USD,True
+CGGO,Capital Group Global Growth Equity ETF,etf,NYSEArca,US,USD,True
+CGTX,"Cognition Therapeutics, Inc.",equity,NasdaqCM,US,USD,True
+CHCI,"Comstock Holding Companies, Inc.",equity,NasdaqCM,US,USD,True
+CHD,"Church & Dwight Co., Inc.",equity,NYSE,US,USD,True
+CHMN,Chester Mining Company,equity,OTC Markets OTCPK,US,USD,True
+CHRRF,Chorus Aviation Inc.,equity,OTC Markets OTCPK,US,USD,True
+CHRW,"C.H. Robinson Worldwide, Inc.",equity,NasdaqGS,US,USD,True
+CHTR,"Charter Communications, Inc.",equity,NasdaqGS,US,USD,True
+CI,The Cigna Group,equity,NYSE,US,USD,True
+CIEN,Ciena Corporation,equity,NYSE,US,USD,True
+CINF,Cincinnati Financial Corporation,equity,NasdaqGS,US,USD,True
+CL,Colgate-Palmolive Company,equity,NYSE,US,USD,True
+CLPXF,China Longyuan Power Group Corporation Limited,equity,OTC Markets OTCPK,US,USD,True
+CLS,Celestica Inc.,equity,NYSE,US,USD,True
+CLVR,Clever Leaves Holdings Inc.,equity,OTC Markets OTCPK,US,USD,True
+CLX,The Clorox Company,equity,NYSE,US,USD,True
+CLYAF,iShares Global Agriculture Index ETF,etf,OTC Markets OTCPK,US,USD,True
+CMCSA,Comcast Corporation,equity,NasdaqGS,US,USD,True
+CME,CME Group Inc.,equity,NasdaqGS,US,USD,True
+CMG,"Chipotle Mexican Grill, Inc.",equity,NYSE,US,USD,True
+CMI,Cummins Inc.,equity,NYSE,US,USD,True
+CMS,CMS Energy Corporation,equity,NYSE,US,USD,True
+CNC,Centene Corporation,equity,NYSE,US,USD,True
+CNO,"CNO Financial Group, Inc.",equity,NYSE,US,USD,True
+CNP,"CenterPoint Energy, Inc.",equity,NYSE,US,USD,True
+CNSMF,Mantle Minerals Limited,equity,OTC Markets OTCPK,US,USD,True
+CNYA,iShares MSCI China A ETF,etf,Cboe US,US,USD,True
+COF,Capital One Financial Corporation,equity,NYSE,US,USD,True
+COHR,Coherent Corp.,equity,NYSE,US,USD,True
+COIN,"Coinbase Global, Inc.",equity,NasdaqGS,US,USD,True
+COO,"The Cooper Companies, Inc.",equity,NasdaqGS,US,USD,True
+COP,ConocoPhillips,equity,NYSE,US,USD,True
+COPR,Idaho Copper Corporation,equity,NYSE American,US,USD,True
+COR,"Cencora, Inc.",equity,NYSE,US,USD,True
+COST,Costco Wholesale Corporation,equity,NasdaqGS,US,USD,True
+COWPP,Canal Capital Corporation PFD EXCH $1.30,equity,OTC Markets OTCPK,US,USD,True
+COXGF,"Cox Infrastructure Group, S.A.",etf,OTC Markets OTCPK,US,USD,True
+CPADF,Cookpad Inc.,equity,OTC Markets OTCPK,US,USD,True
+CPAY,"Corpay, Inc.",equity,NYSE,US,USD,True
+CPRT,"Copart, Inc.",equity,NasdaqGS,US,USD,True
+CPT,Camden Property Trust,equity,NYSE,US,USD,True
+CRD.A,Crawford & Company,equity,NYSE,US,USD,True
+CRH,CRH plc,equity,NYSE,US,USD,True
+CRL,"Charles River Laboratories International, Inc.",equity,NYSE,US,USD,True
+CRM,"Salesforce, Inc.",equity,NYSE,US,USD,True
+CRMLW,Critical Metals Corp.,equity,NasdaqCM,US,USD,True
+CRSQ,"Corporate Restaurant Concepts, Inc.",equity,OTC Markets OTCPK,US,USD,True
+CRWD,"CrowdStrike Holdings, Inc.",equity,NasdaqGS,US,USD,True
+CSCIF,COSCIENS Biopharma Inc.,equity,OTC Markets OTCQB,US,USD,True
+CSCL,Direxion Daily CSCO Bull 2X Shares,etf,NasdaqGM,US,USD,True
+CSCO,"Cisco Systems, Inc.",equity,NasdaqGS,US,USD,True
+CSGP,"CoStar Group, Inc.",equity,NasdaqGS,US,USD,True
+CSRA,Cohen & Steers Real Assets Active ETF,etf,NYSEArca,US,USD,True
+CSX,CSX Corporation,equity,NasdaqGS,US,USD,True
+CTAAU,ClearThink 1 Acquisition Corp.,equity,NasdaqGM,US,USD,True
+CTAS,Cintas Corporation,equity,NasdaqGS,US,USD,True
+CTAZF,China Star Entertainment Limited,equity,OTC Markets OTCPK,US,USD,True
+CTFTS,"Cityfunds I, LLC",etf,OTC Markets OTCPK,US,USD,True
+CTOS,"Custom Truck One Source, Inc.",equity,NYSE,US,USD,True
+CTSH,Cognizant Technology Solutions Corporation,equity,NasdaqGS,US,USD,True
+CTUY,Century Next Financial Corporation,equity,OTC Markets OTCQX,US,USD,True
+CTVA,"Corteva, Inc.",equity,NYSE,US,USD,True
+CVNA,Carvana Co.,equity,NYSE,US,USD,True
+CVS,CVS Health Corporation,equity,NYSE,US,USD,True
+CVX,Chevron Corporation,equity,NYSE,US,USD,True
+CWNOF,ChineseWorldNet.Com Inc.,equity,OTC Markets OTCPK,US,USD,True
+CYCUW,"Cycurion, Inc.",equity,NasdaqCM,US,USD,True
+D,"Dominion Energy, Inc.",equity,NYSE,US,USD,True
+DAL,"Delta Air Lines, Inc.",equity,NYSE,US,USD,True
+DASH,"DoorDash, Inc.",equity,NasdaqGS,US,USD,True
+DD,"DuPont de Nemours, Inc.",equity,NYSE,US,USD,True
+DDOG,"Datadog, Inc.",equity,NasdaqGS,US,USD,True
+DE,Deere & Company,equity,NYSE,US,USD,True
+DECK,Deckers Outdoor Corporation,equity,NYSE,US,USD,True
+DEDVF,Decisive Dividend Corporation,equity,OTC Markets OTCPK,US,USD,True
+DELL,Dell Technologies Inc.,equity,NYSE,US,USD,True
+DEMO,"Democrasoft Holdings, Inc.",equity,OTC Markets OTCPK,US,USD,True
+DFIN,"Donnelley Financial Solutions, Inc.",equity,NYSE,US,USD,True
+DG,Dollar General Corporation,equity,NYSE,US,USD,True
+DGX,Quest Diagnostics Incorporated,equity,NYSE,US,USD,True
+DHI,"D.R. Horton, Inc.",equity,NYSE,US,USD,True
+DHR,Danaher Corporation,equity,NYSE,US,USD,True
+DIA,State Street SPDR Dow Jones Industrial Average ETF Trust,etf,NYSEArca,US,USD,True
+DICCF,DIC Corporation,equity,OTC Markets OTCPK,US,USD,True
+DIS,The Walt Disney Company,equity,NYSE,US,USD,True
+DIT,AMCON Distributing Company,equity,NYSE American,US,USD,True
+DIV,Global X SuperDividend U.S. ETF,etf,NYSEArca,US,USD,True
+DJIA,Global X Dow 30 Covered Call ETF,etf,NYSEArca,US,USD,True
+DLR,"Digital Realty Trust, Inc.",equity,NYSE,US,USD,True
+DLTR,"Dollar Tree, Inc.",equity,NasdaqGS,US,USD,True
+DNRGF,D3 Energy Limited,equity,OTC Markets OTCQX,US,USD,True
+DOC,"Healthpeak Properties, Inc.",equity,NYSE,US,USD,True
+DOV,Dover Corporation,equity,NYSE,US,USD,True
+DOW,Dow Inc.,equity,NYSE,US,USD,True
+DPZ,"Domino's Pizza, Inc.",equity,NasdaqGS,US,USD,True
+DQSE,FT Vest NASDAQ-100 Dual Directional Buffer ETF - September,etf,Cboe US,US,USD,True
+DRI,"Darden Restaurants, Inc.",equity,NYSE,US,USD,True
+DRMTY,Dr. Martens plc,equity,OTC Markets OTCPK,US,USD,True
+DRUG,Bright Minds Biosciences Inc.,equity,NasdaqCM,US,USD,True
+DSCSY,Disco Corporation,equity,OTC Markets OTCPK,US,USD,True
+DTE,DTE Energy Company,equity,NYSE,US,USD,True
+DUK,Duke Energy Corporation,equity,NYSE,US,USD,True
+DVA,DaVita Inc.,equity,NYSE,US,USD,True
+DVN,Devon Energy Corporation,equity,NYSE,US,USD,True
+DVVDF,Dividend Select 15 Corp.,equity,OTC Markets OTCPK,US,USD,True
+DXCM,"DexCom, Inc.",equity,NasdaqGS,US,USD,True
+EA,Electronic Arts Inc,equity,NasdaqGS,US,USD,True
+EBAY,eBay Inc.,equity,NasdaqGS,US,USD,True
+ECCC,Eagle Point Credit Company,equity,NYSE,US,USD,True
+ECHO,EchoStar Corporation,equity,NasdaqGS,US,USD,True
+ECL,Ecolab Inc.,equity,NYSE,US,USD,True
+ED,"Consolidated Edison, Inc.",equity,NYSE,US,USD,True
+EDGQ,Global X Nasdaq-100 Income Edge ETF,etf,NYSEArca,US,USD,True
+EDVMF,Endeavour Mining plc,equity,OTC Markets OTCQX,US,USD,True
+EEIQ,EpicQuest Education Group International Limited,equity,NasdaqCM,US,USD,True
+EEM,iShares MSCI Emerging Markets ETF,etf,NYSEArca,US,USD,True
+EEMX,State Street SPDR MSCI Emerging Markets Fossil Fuel Reserves Free ETF,etf,NYSEArca,US,USD,True
+EFNCF,Legal & General UCITS ETF Plc - L&G Longer Dated All Commodities UCITS ETF,etf,OTC Markets OTCPK,US,USD,True
+EFX,Equifax Inc.,equity,NYSE,US,USD,True
+EG,"Everest Group, Ltd.",equity,NYSE,US,USD,True
+EGOC,Energy 1 Corp.,equity,OTC Markets OTCPK,US,USD,True
+EIX,Edison International,equity,NYSE,US,USD,True
+EKZRF,Eckert & Ziegler SE,equity,OTC Markets OTCPK,US,USD,True
+EL,The Estée Lauder Companies Inc.,equity,NYSE,US,USD,True
+ELV,"Elevance Health, Inc.",equity,NYSE,US,USD,True
+EMDM,First Trust Bloomberg Emerging Market Democracies ETF,etf,NYSEArca,US,USD,True
+EME,"EMCOR Group, Inc.",equity,NYSE,US,USD,True
+EMR,Emerson Electric Co.,equity,NYSE,US,USD,True
+ENHD,Energroup Holdings Corp.,equity,OTC Markets OTCPK,US,USD,True
+ENHE,iShares Enhanced Emerging Markets Active ETF,etf,NasdaqGM,US,USD,True
+ENSV,Enservco Corporation,equity,OTC Markets OTCPK,US,USD,True
+ENTEF,ESE Entertainment Inc.,equity,OTC Markets OTCPK,US,USD,True
+ENVB,"Enveric Biosciences, Inc.",equity,NasdaqCM,US,USD,True
+EOG,"EOG Resources, Inc.",equity,NYSE,US,USD,True
+EOT,Eaton Vance National Municipal Opportunities Trust,equity,NYSE,US,USD,True
+EPTI,"Environmental Packaging Technologies Holdings, Inc.",equity,OTC Markets OTCPK,US,USD,True
+EPV,ProShares UltraShort FTSE Europe,etf,NYSEArca,US,USD,True
+EQIX,"Equinix, Inc.",equity,NasdaqGS,US,USD,True
+EQR,Equity Residential,equity,NYSE,US,USD,True
+EQT,EQT Corporation,equity,NYSE,US,USD,True
+EQTRF,Altamira Gold Corp.,equity,OTC Markets OTCQB,US,USD,True
+ERC,Allspring Multi-Sector Income Fund,equity,NYSE American,US,USD,True
+ERIE,Erie Indemnity Company,equity,NasdaqGS,US,USD,True
+ES,Eversource Energy,equity,NYSE,US,USD,True
+ESS,"Essex Property Trust, Inc.",equity,NYSE,US,USD,True
+ETH,Grayscale Ethereum Mini Trust ETF,etf,NYSEArca,US,USD,True
+ETN,Eaton Corporation plc,equity,NYSE,US,USD,True
+ETR,Entergy Corporation,equity,NYSE,US,USD,True
+EVCO,EVCO,equity,OTC Markets OTCPK,US,USD,True
+EVRG,"Evergy, Inc.",equity,NasdaqGS,US,USD,True
+EVRYF,Evolve Royalties Ltd,equity,OTC Markets OTCQX,US,USD,True
+EVSO,Evolution Solar Corp,etf,OTC Markets OTCPK,US,USD,True
+EVTWF,Vertical Aerospace Ltd.,equity,OTC Markets OTCPK,US,USD,True
+EVYM,Eaton Vance High Income Municipal ETF,etf,NasdaqGM,US,USD,True
+EW,Edwards Lifesciences Corporation,equity,NYSE,US,USD,True
+EWV,ProShares UltraShort MSCI Japan,etf,NYSEArca,US,USD,True
+EWY,iShares MSCI South Korea ETF,etf,NYSEArca,US,USD,True
+EXC,Exelon Corporation,equity,NasdaqGS,US,USD,True
+EXE,Expand Energy Corporation,equity,NasdaqGS,US,USD,True
+EXPD,"Expeditors International of Washington, Inc.",equity,NYSE,US,USD,True
+EXPE,"Expedia Group, Inc.",equity,NasdaqGS,US,USD,True
+EXR,Extra Space Storage Inc.,equity,NYSE,US,USD,True
+EXYNW,"Exyn Technologies, Inc.",equity,NasdaqCM,US,USD,True
+F,Ford Motor Company,equity,NYSE,US,USD,True
+FACT,FACT II Acquisition Corp,equity,NasdaqGM,US,USD,True
+FANG,"Diamondback Energy, Inc.",equity,NasdaqGS,US,USD,True
+FAST,Fastenal Company,equity,NasdaqGS,US,USD,True
+FAX,Abrdn Asia-Pacific Income Fund Inc,equity,NYSE American,US,USD,True
+FBX,Corgi META 2x Daily ETF,etf,Cboe US,US,USD,True
+FCELB,"FuelCell Energy, Inc.",equity,OTC Markets OTCPK,US,USD,True
+FCX,Freeport-McMoRan Inc.,equity,NYSE,US,USD,True
+FDS,FactSet Research Systems Inc.,equity,NYSE,US,USD,True
+FDX,FedEx Corporation,equity,NYSE,US,USD,True
+FDXF,"FedEx Freight Holding Company, Inc.",equity,NYSE,US,USD,True
+FE,FirstEnergy Corp.,equity,NYSE,US,USD,True
+FEMB,First Trust Emerging Markets Local Currency Bond ETF,etf,NasdaqGM,US,USD,True
+FENI,Fidelity Enhanced International ETF,etf,NYSEArca,US,USD,True
+FERAR,Fifth Era Acquisition Corp I,equity,NasdaqGM,US,USD,True
+FFIV,"F5, Inc.",equity,NasdaqGS,US,USD,True
+FICO,Fair Isaac Corporation,equity,NYSE,US,USD,True
+FINN,"First National of Nebraska, Inc.",equity,OTC Markets OTCID,US,USD,True
+FIS,"Fidelity National Information Services, Inc.",equity,NYSE,US,USD,True
+FISV,"Fiserv, Inc.",equity,NasdaqGS,US,USD,True
+FITB,Fifth Third Bancorp,equity,NYSE,US,USD,True
+FIX,"Comfort Systems USA, Inc.",equity,NYSE,US,USD,True
+FJTNF,"Fuji Media Holdings, Inc.",equity,OTC Markets OTCPK,US,USD,True
+FLEX,Flex Ltd.,equity,NasdaqGS,US,USD,True
+FLG,"Flagstar Bank, National Association",equity,NYSE,US,USD,True
+FLMP,"Flame Seal Products, Inc.",equity,OTC Markets OTCPK,US,USD,True
+FLRG,Fidelity U.S. Multifactor ETF,etf,NYSEArca,US,USD,True
+FLUD,Franklin Ultra Short Bond ETF,etf,NYSEArca,US,USD,True
+FMCCN,Federal Home Loan Mortgage Corporation,equity,OTC Markets OTCQB,US,USD,True
+FMHI,First Trust Municipal High Income ETF,etf,NasdaqGM,US,USD,True
+FNKO,"Funko, Inc.",equity,NasdaqGS,US,USD,True
+FOFO,"Hang Feng Technology Innovation Co., Ltd.",equity,NasdaqCM,US,USD,True
+FOX,Fox Corporation,equity,NasdaqGS,US,USD,True
+FOXA,Fox Corporation,equity,NasdaqGS,US,USD,True
+FPRUY,Fraport AG,equity,OTC Markets OTCPK,US,USD,True
+FRD,"Friedman Industries, Incorporated",equity,NasdaqGS,US,USD,True
+FRT,Federal Realty Investment Trust,equity,NYSE,US,USD,True
+FSCO,FS Credit Opportunities Corp.,equity,NYSE,US,USD,True
+FSLR,"First Solar, Inc.",equity,NasdaqGS,US,USD,True
+FTAI,FTAI Aviation Ltd.,equity,NasdaqGS,US,USD,True
+FTNT,"Fortinet, Inc.",equity,NasdaqGS,US,USD,True
+FTV,Fortive Corporation,equity,NYSE,US,USD,True
+FUN,Six Flags Entertainment Corporation,equity,NYSE,US,USD,True
+FUTU,Futu Holdings Limited,equity,NasdaqGM,US,USD,True
+FVRR,Fiverr International Ltd.,equity,NYSE,US,USD,True
+FX,FX,equity,NYSE,US,USD,True
+FXY,Invesco CurrencyShares Japanese Yen Trust,etf,NYSEArca,US,USD,True
+GAIA,"Gaia, Inc.",equity,NasdaqGM,US,USD,True
+GAPJ,Golden Apple Oil & Gas Inc.,equity,OTC Markets OTCPK,US,USD,True
+GD,General Dynamics Corporation,equity,NYSE,US,USD,True
+GDDY,GoDaddy Inc.,equity,NYSE,US,USD,True
+GDTC,CytoMed Therapeutics Limited,equity,NasdaqCM,US,USD,True
+GE,GE Aerospace,equity,NYSE,US,USD,True
+GEHC,GE HealthCare Technologies Inc.,equity,NasdaqGS,US,USD,True
+GEN,Gen Digital Inc.,equity,NasdaqGS,US,USD,True
+GERS,CleanTech Alpha Corporation,equity,OTC Markets OTCPK,US,USD,True
+GEV,GE Vernova Inc.,equity,NYSE,US,USD,True
+GFTRF,Gold'n Futures Mineral Corp.,equity,OTC Markets OTCPK,US,USD,True
+GILD,"Gilead Sciences, Inc.",equity,NasdaqGS,US,USD,True
+GIPIF,Green Impact Partners Inc.,equity,OTC Markets OTCPK,US,USD,True
+GIS,"General Mills, Inc.",equity,NYSE,US,USD,True
+GL,Globe Life Inc.,equity,NYSE,US,USD,True
+GLD,SPDR Gold Shares,etf,NYSEArca,US,USD,True
+GLDN,Nicholas Gold Income ETF,etf,NYSEArca,US,USD,True
+GLOBX,BrandywineGLOBAL Global Opp Bd USDH IS,etf,Nasdaq,US,USD,True
+GLW,Corning Incorporated,equity,NYSE,US,USD,True
+GLWG,Leverage Shares 2X Long GLW Daily ETF,etf,NasdaqGM,US,USD,True
+GM,General Motors Company,equity,NYSE,US,USD,True
+GMALY,Genting Malaysia Berhad,equity,OTC Markets OTCID,US,USD,True
+GMTH,GMTech Inc.,equity,OTC Markets OTCPK,US,USD,True
+GMVDF,G Medical Innovations Holdings Ltd,equity,OTC Markets OTCPK,US,USD,True
+GNPX,"Genprex, Inc.",equity,NasdaqCM,US,USD,True
+GNRC,Generac Holdings Inc.,equity,NYSE,US,USD,True
+GOOG,Alphabet Inc.,equity,NasdaqGS,US,USD,True
+GOOGL,Alphabet Inc.,equity,NasdaqGS,US,USD,True
+GPC,Genuine Parts Company,equity,NYSE,US,USD,True
+GPN,Global Payments Inc.,equity,NYSE,US,USD,True
+GRDOS,"Arrived Homes 5, LLC",etf,OTC Markets OTCPK,US,USD,True
+GRMN,Garmin Ltd.,equity,NYSE,US,USD,True
+GS,"The Goldman Sachs Group, Inc.",equity,NYSE,US,USD,True
+GSRF,GSR IV Acquisition Corp.,equity,NasdaqGM,US,USD,True
+GTBP,"GT Biopharma, Inc.",equity,NasdaqCM,US,USD,True
+GTPS,"Great American Bancorp, Inc.",equity,OTC Markets OTCID,US,USD,True
+GURE,"Gulf Resources, Inc.",equity,NasdaqCM,US,USD,True
+GURNF,"Gurunavi, Inc.",equity,OTC Markets OTCPK,US,USD,True
+GWW,"W.W. Grainger, Inc.",equity,NYSE,US,USD,True
+HAL,Halliburton Company,equity,NYSE,US,USD,True
+HAS,"Hasbro, Inc.",equity,NasdaqGS,US,USD,True
+HBAN,Huntington Bancshares Incorporated,equity,NasdaqGS,US,USD,True
+HBNC,"Horizon Bancorp, Inc.",equity,NasdaqGS,US,USD,True
+HCA,"HCA Healthcare, Inc.",equity,NYSE,US,USD,True
+HCGI,Huntwicke Capital Group Inc.,equity,OTC Markets OTCID,US,USD,True
+HD,"The Home Depot, Inc.",equity,NYSE,US,USD,True
+HDRNW,"Hadron Energy, Inc.",equity,NasdaqCM,US,USD,True
+HDVXF,Herald Investment Trust PLC,equity,OTC Markets OTCPK,US,USD,True
+HELX,Franklin Genomic Advancements ETF,etf,Cboe US,US,USD,True
+HEQQ,JPMorgan Nasdaq Hedged Equity Laddered Overlay ETF,etf,NasdaqGM,US,USD,True
+HIG,"The Hartford Insurance Group, Inc.",equity,NYSE,US,USD,True
+HII,"Huntington Ingalls Industries, Inc.",equity,NYSE,US,USD,True
+HJUN,Corgi U.S. Equities 100% Structured Buffer ETF - June Series,etf,Cboe US,US,USD,True
+HLDCY,Henderson Land Development Company Limited,equity,OTC Markets OTCPK,US,USD,True
+HLNE,Hamilton Lane Incorporated,equity,NasdaqGS,US,USD,True
+HLT,Hilton Worldwide Holdings Inc. Common Stock,equity,NYSE,US,USD,True
+HNHCF,"Honeys Holdings Co., Ltd.",equity,OTC Markets OTCPK,US,USD,True
+HON,Honeywell International Inc.,equity,NasdaqGS,US,USD,True
+HONA,Honeywell Aerospace Inc.,equity,NasdaqGS,US,USD,True
+HOOD,"Robinhood Markets, Inc.",equity,NasdaqGS,US,USD,True
+HPE,Hewlett Packard Enterprise Company,equity,NYSE,US,USD,True
+HPHTF,Hamamatsu Photonics K.K.,equity,OTC Markets OTCPK,US,USD,True
+HPHTY,Hamamatsu Photonics K.K.,equity,OTC Markets OTCPK,US,USD,True
+HPQ,HP Inc.,equity,NYSE,US,USD,True
+HRL,Hormel Foods Corporation,equity,NYSE,US,USD,True
+HSBH,HSBC Holdings PLC ADRhedged,etf,NYSEArca,US,USD,True
+HSFI,"Homeland Safety International, Inc.",equity,OTC Markets OTCPK,US,USD,True
+HSHZY,Hoshizaki Corporation,equity,OTC Markets OTCPK,US,USD,True
+HSIC,"Henry Schein, Inc.",equity,NasdaqGS,US,USD,True
+HST,"Host Hotels & Resorts, Inc.",equity,NasdaqGS,US,USD,True
+HSTA,Hestia Insight Inc.,equity,OTC Markets OTCQB,US,USD,True
+HSY,The Hershey Company,equity,NYSE,US,USD,True
+HTT,High Templar Tech Limited,equity,NYSE,US,USD,True
+HUBB,Hubbell Incorporated,equity,NYSE,US,USD,True
+HUM,Humana Inc.,equity,NYSE,US,USD,True
+HUPHY,Hutchison Port Holdings Trust,equity,OTC Markets OTCPK,US,USD,True
+HWARF,"Heiwa Real Estate Co., Ltd.",equity,OTC Markets OTCPK,US,USD,True
+HWM,Howmet Aerospace Inc.,equity,NYSE,US,USD,True
+HXA,Mast HedgeIndex Corporate Arbitrage ETF,etf,NYSEArca,US,USD,True
+HXPN,"Harris Exploration, Inc.",equity,OTC Markets OTCPK,US,USD,True
+HYAC,Haymaker Acquisition Corp V,equity,NYSE,US,USD,True
+IAUGF,Insurance Australia Group Limited,equity,OTC Markets OTCPK,US,USD,True
+IB,IB,equity,NasdaqGS,US,USD,True
+IBDZ,iShares iBonds Dec 2034 Term Corporate ETF,etf,NYSEArca,US,USD,True
+IBKR,"Interactive Brokers Group, Inc.",equity,NasdaqGS,US,USD,True
+IBM,International Business Machines Corporation,equity,NYSE,US,USD,True
+IBSS,"Integrated Business Systems & Services, Inc.",equity,OTC Markets OTCPK,US,USD,True
+ICABY,CTF Media & Entertainment Limited,equity,OTC Markets OTCPK,US,USD,True
+ICE,"Intercontinental Exchange, Inc.",equity,NYSE,US,USD,True
+IDCC,"InterDigital, Inc.",equity,NasdaqGS,US,USD,True
+IDPUF,IDP Education Limited,equity,OTC Markets OTCPK,US,USD,True
+IDVY,First Trust International Rising Dividend Achievers ETF,etf,NasdaqGM,US,USD,True
+IDXX,"IDEXX Laboratories, Inc.",equity,NasdaqGS,US,USD,True
+IE,Ivanhoe Electric Inc.,equity,NYSE American,US,USD,True
+IEX,IDEX Corporation,equity,NYSE,US,USD,True
+IFF,International Flavors & Fragrances Inc.,equity,NYSE,US,USD,True
+IFLN,Invesco Bloomberg Enhanced Fallen Angels ETF,etf,NYSEArca,US,USD,True
+IFV,First Trust Dorsey Wright International Focus 5 ETF,etf,NasdaqGM,US,USD,True
+IFXY,"Infrax Systems, Inc.",equity,OTC Markets OTCID,US,USD,True
+IGNE,"Igene Biotechnology, Inc.",equity,OTC Markets OTCPK,US,USD,True
+IHS,IHS Holding Limited,equity,NYSE,US,USD,True
+IJK,iShares S&P Mid-Cap 400 Growth ETF,etf,NYSEArca,US,USD,True
+IMPJY,Webuild S.p.A.,equity,OTC Markets OTCPK,US,USD,True
+IN,IN,etf,YHD,US,USD,True
+INCY,Incyte Corporation,equity,NasdaqGS,US,USD,True
+INFY,Infosys Limited,equity,NYSE,US,USD,True
+INT,Corgi Intc 2x Daily ETF,etf,Cboe US,US,USD,True
+INTA,"Intapp, Inc.",equity,NasdaqGS,US,USD,True
+INTC,Intel Corporation,equity,NasdaqGS,US,USD,True
+INTL,Main International ETF,etf,Cboe US,US,USD,True
+INTU,Intuit Inc.,equity,NasdaqGS,US,USD,True
+INVH,Invitation Homes Inc.,equity,NYSE,US,USD,True
+IP,International Paper Company,equity,NYSE,US,USD,True
+IPGLF,Interpump Group S.p.A.,equity,OTC Markets OTCPK,US,USD,True
+IPGYY,Interpump Group S.p.A.,equity,OTC Markets OTCPK,US,USD,True
+IQV,IQVIA Holdings Inc.,equity,NYSE,US,USD,True
+IR,Ingersoll Rand Inc.,equity,NYSE,US,USD,True
+IREMF,iShares Public Limited Company - iShares MSCI EM UCITS ETF USD (Dist),equity,OTC Markets OTCPK,US,USD,True
+IRM,Iron Mountain Incorporated,equity,NYSE,US,USD,True
+IRSIF,iShares IV Public Limited Company - iShares Fallen Angels High Yield Corporate Bond UCITS ETF,equity,OTC Markets OTCPK,US,USD,True
+ISHXF,iShares Canadian Government Bond Index ETF,equity,OTC Markets OTCPK,US,USD,True
+ISNRU,Snow Rothschild Acquisition Corp,equity,NasdaqGM,US,USD,True
+ISRG,"Intuitive Surgical, Inc.",equity,NasdaqGS,US,USD,True
+ISRJF,ReGen III Corp.,equity,OTC Markets OTCQB,US,USD,True
+ISWN,Amplify BlackSwan ISWN ETF,etf,NYSEArca,US,USD,True
+IT,"Gartner, Inc.",equity,NYSE,US,USD,True
+ITDH,Ishares Lifepath Target Date 2060 ETF,etf,NYSEArca,US,USD,True
+ITEX,ITEX Corporation,equity,OTC Markets OTCID,US,USD,True
+ITHAW,ITHAX Acquisition Corp III,equity,NasdaqGM,US,USD,True
+ITMIF,iTech Minerals Ltd,equity,OTC Markets OTCPK,US,USD,True
+ITW,Illinois Tool Works Inc.,equity,NYSE,US,USD,True
+IVCBF,Invest Acquisition Corporation,equity,OTC Markets OTCPK,US,USD,True
+IVGAF,IVGAF,etf,OTC Markets OTCPK,US,USD,True
+IVIXF,Invion Limited,equity,OTC Markets OTCPK,US,USD,True
+IVPEF,ISHARES V PLC,etf,OTC Markets OTCPK,US,USD,True
+IVZ,Invesco Ltd.,equity,NYSE,US,USD,True
+IWM,iShares Russell 2000 ETF,etf,NYSEArca,US,USD,True
+J,Jacobs Solutions Inc.,equity,NYSE,US,USD,True
+JADE,JPMorgan Active Developing Markets Equity ETF,etf,NYSEArca,US,USD,True
+JBHT,"J.B. Hunt Transport Services, Inc.",equity,NasdaqGS,US,USD,True
+JBK,"Corporate Backed Trust Certificates, Goldman Sachs Capital I Securities-Backed Series 2004-6 04-6 A1 3.50",equity,NYSE,US,USD,True
+JBL,Jabil Inc.,equity,NYSE,US,USD,True
+JCI,Johnson Controls International plc,equity,NYSE,US,USD,True
+JDST,Direxion Daily Junior Gold Miners Index Bear 2X Shares,etf,NYSEArca,US,USD,True
+JEPI,JPMorgan Equity Premium Income ETF,etf,NYSEArca,US,USD,True
+JKHY,"Jack Henry & Associates, Inc.",equity,NasdaqGS,US,USD,True
+JNHMF,Jack Nathan Medical Corp.,equity,OTC Markets OTCPK,US,USD,True
+JNJ,Johnson & Johnson,equity,NYSE,US,USD,True
+JOBX,Tradr 2X Long JOBY Daily ETF,etf,Cboe US,US,USD,True
+JPM,JPMorgan Chase & Co.,equity,NYSE,US,USD,True
+JPPIF,"Japan Post Insurance Co., Ltd.",equity,OTC Markets OTCPK,US,USD,True
+JUKCF,Juki Corporation,equity,OTC Markets OTCPK,US,USD,True
+KAEPY,"The Kansai Electric Power Company, Incorporated",equity,OTC Markets OTCPK,US,USD,True
+KDP,Keurig Dr Pepper Inc.,equity,NasdaqGS,US,USD,True
+KEY,KeyCorp,equity,NYSE,US,USD,True
+KEYS,"Keysight Technologies, Inc.",equity,NYSE,US,USD,True
+KHC,The Kraft Heinz Company,equity,NYSE,US,USD,True
+KIM,Kimco Realty Corporation,equity,NYSE,US,USD,True
+KKR,KKR & Co. Inc.,equity,NYSE,US,USD,True
+KLAC,KLA Corporation,equity,NasdaqGS,US,USD,True
+KMB,Kimberly-Clark Corporation,equity,NasdaqGS,US,USD,True
+KMI,"Kinder Morgan, Inc.",equity,NYSE,US,USD,True
+KO,The Coca-Cola Company,equity,NYSE,US,USD,True
+KOLR,"Kolorfusion International, Inc.",equity,OTC Markets OTCPK,US,USD,True
+KPLUY,K+S Aktiengesellschaft,equity,OTC Markets OTCQX,US,USD,True
+KR,The Kroger Co.,equity,NYSE,US,USD,True
+KVUE,Kenvue Inc.,equity,NYSE,US,USD,True
+L,Loews Corporation,equity,NYSE,US,USD,True
+LDOS,"Leidos Holdings, Inc.",equity,NYSE,US,USD,True
+LDRI,iShares iBonds 1-5 Year TIPS Ladder ETF,etf,NYSEArca,US,USD,True
+LEN,Lennar Corporation,equity,NYSE,US,USD,True
+LFAC,Leapfrog Acquisition Corporation,equity,NasdaqGM,US,USD,True
+LGHL,Lion Group Holding Ltd.,equity,NasdaqCM,US,USD,True
+LGPS,LogProstyle Inc.,equity,NYSE American,US,USD,True
+LH,Labcorp Holdings Inc.,equity,NYSE,US,USD,True
+LHX,"L3Harris Technologies, Inc.",equity,NYSE,US,USD,True
+LIBD,LifeX 2065 Inflation-Protected Longevity Income ETF,etf,Cboe US,US,USD,True
+LII,Lennox International Inc.,equity,NYSE,US,USD,True
+LIN,Linde plc,equity,NasdaqGS,US,USD,True
+LINRF,Liontown Limited,equity,OTC Markets OTCPK,US,USD,True
+LITE,Lumentum Holdings Inc.,equity,NasdaqGS,US,USD,True
+LITZ,Tradr 2X Short LITE Daily ETF,etf,Cboe US,US,USD,True
+LLKKF,Lake Resources NL,equity,OTC Markets OTCQB,US,USD,True
+LLY,Eli Lilly and Company,equity,NYSE,US,USD,True
+LMT,Lockheed Martin Corporation,equity,NYSE,US,USD,True
+LNMG,Linike Medical Group Ltd.,equity,OTC Markets OTCID,US,USD,True
+LNT,Alliant Energy Corporation,equity,NasdaqGS,US,USD,True
+LOBEF,Lobe Sciences Ltd.,equity,OTC Markets OTCQB,US,USD,True
+LOMEF,Black Spruce Exploration Inc.,equity,OTC Markets OTCPK,US,USD,True
+LONA,"LeonaBio, Inc.",equity,NasdaqCM,US,USD,True
+LOTI,Liberty One Tactical Income ETF,etf,NasdaqGM,US,USD,True
+LOW,"Lowe's Companies, Inc.",equity,NYSE,US,USD,True
+LRCX,Lam Research Corporation,equity,NasdaqGS,US,USD,True
+LSAF,LeaderSharesTM AlphaFactor US Core Equity ETF,etf,NYSEArca,US,USD,True
+LSEQ,Harbor Long-Short Equity ETF,etf,NYSEArca,US,USD,True
+LULU,lululemon athletica inc.,equity,NasdaqGS,US,USD,True
+LUV,Southwest Airlines Co.,equity,NYSE,US,USD,True
+LVS,Las Vegas Sands Corp.,equity,NYSE,US,USD,True
+LYB,LyondellBasell Industries N.V.,equity,NYSE,US,USD,True
+LYTS,LSI Industries Inc.,equity,NasdaqGS,US,USD,True
+LYV,"Live Nation Entertainment, Inc.",equity,NYSE,US,USD,True
+M,"Macy's, Inc.",equity,NYSE,US,USD,True
+MA,Mastercard Incorporated,equity,NYSE,US,USD,True
+MAA,"Mid-America Apartment Communities, Inc.",equity,NYSE,US,USD,True
+MAR,"Marriott International, Inc.",equity,NasdaqGS,US,USD,True
+MAS,Masco Corporation,equity,NYSE,US,USD,True
+MBUMY,"Mabuchi Motor Co., Ltd.",equity,OTC Markets OTCPK,US,USD,True
+MCD,McDonald's Corporation,equity,NYSE,US,USD,True
+MCHP,Microchip Technology Incorporated,equity,NasdaqGS,US,USD,True
+MCHVF,MGM China Holdings Limited,equity,OTC Markets OTCPK,US,USD,True
+MCK,McKesson Corporation,equity,NYSE,US,USD,True
+MCO,Moody's Corporation,equity,NYSE,US,USD,True
+MDAW,Media Way Corp.,equity,OTC Markets OTCPK,US,USD,True
+MDLZ,"Mondelez International, Inc.",equity,NasdaqGS,US,USD,True
+MDRA,Medra Corporation,equity,OTC Markets OTCPK,US,USD,True
+MDSQF,Minsud Resources Corp.,equity,OTC Markets OTCPK,US,USD,True
+MDT,Medtronic plc,equity,NYSE,US,USD,True
+MEC,"Mayville Engineering Company, Inc.",equity,NYSE,US,USD,True
+MET,"MetLife, Inc.",equity,NYSE,US,USD,True
+META,"Meta Platforms, Inc.",equity,NasdaqGS,US,USD,True
+MFM,Aberdeen Municipal Income Fund,equity,NYSE,US,USD,True
+MGA,Magna International Inc.,equity,NYSE,US,USD,True
+MGM,MGM Resorts International,equity,NYSE,US,USD,True
+MITFY,Mitie Group plc,equity,OTC Markets OTCPK,US,USD,True
+MKC,"McCormick & Company, Incorporated",equity,NYSE,US,USD,True
+MKSEF,Marksmen Energy Inc.,equity,OTC Markets OTCPK,US,USD,True
+MLM,"Martin Marietta Materials, Inc.",equity,NYSE,US,USD,True
+MLYCF,Multi-Metal Development Ltd.,equity,OTC Markets OTCPK,US,USD,True
+MMM,3M Company,equity,NYSE,US,USD,True
+MMSDF,Macarthur Minerals Limited,equity,OTC Markets OTCPK,US,USD,True
+MNESP,MSA Safety Incorporated,equity,OTC Markets OTCPK,US,USD,True
+MNSAF,Mineros S.A.,equity,OTC Markets OTCQX,US,USD,True
+MNST,Monster Beverage Corporation,equity,NasdaqGS,US,USD,True
+MO,"Altria Group, Inc.",equity,NYSE,US,USD,True
+MOGMF,Mogotes Metals Inc.,equity,OTC Markets OTCQB,US,USD,True
+MOHCY,Motor Oil (Hellas) Corinth Refineries S.A.,equity,OTC Markets OTCPK,US,USD,True
+MOS,The Mosaic Company,equity,NYSE,US,USD,True
+MPAA,"Motorcar Parts of America, Inc.",equity,NasdaqGS,US,USD,True
+MPC,Marathon Petroleum Corporation,equity,NYSE,US,USD,True
+MPEVF,M.P. Evans Group PLC,equity,OTC Markets OTCPK,US,USD,True
+MPWR,"Monolithic Power Systems, Inc.",equity,NasdaqGS,US,USD,True
+MRCO,Mercator Acquisition Corp.,equity,NasdaqGM,US,USD,True
+MRK,"Merck & Co., Inc.",equity,NYSE,US,USD,True
+MRKR,"Marker Therapeutics, Inc.",equity,NasdaqCM,US,USD,True
+MRNA,"Moderna, Inc.",equity,NasdaqGS,US,USD,True
+MRP,"Millrose Properties, Inc.",equity,NYSE,US,USD,True
+MRSH,"Marsh & McLennan Companies, Inc.",equity,NYSE,US,USD,True
+MRT,"Marti Technologies, Inc.",equity,NYSE American,US,USD,True
+MRVL,"Marvell Technology, Inc.",equity,NasdaqGS,US,USD,True
+MS,Morgan Stanley,equity,NYSE,US,USD,True
+MSCI,MSCI Inc.,equity,NYSE,US,USD,True
+MSFT,Microsoft Corporation,equity,NasdaqGS,US,USD,True
+MSI,"Motorola Solutions, Inc.",equity,NYSE,US,USD,True
+MTASF,Montana Aerospace AG,equity,OTC Markets OTCPK,US,USD,True
+MTB,M&T Bank Corporation,equity,NYSE,US,USD,True
+MTD,Mettler-Toledo International Inc.,equity,NYSE,US,USD,True
+MTHRF,"M3, Inc.",equity,OTC Markets OTCPK,US,USD,True
+MTWIS,MTWIS,etf,OTC Markets OTCPK,US,USD,True
+MTWMS,"Masterworks Vault 3, Llc",etf,OTC Markets OTCPK,US,USD,True
+MU,"Micron Technology, Inc.",equity,NasdaqGS,US,USD,True
+MUNG,Northern Trust 2046 Tax-Exempt Distributing Ladder ETF,etf,NYSEArca,US,USD,True
+MWKHS,"Masterworks 287, Llc",etf,OTC Markets OTCPK,US,USD,True
+MWTES,"Masterworks 289, LLC",etf,OTC Markets OTCPK,US,USD,True
+MYBUF,Meyer Burger Technology AG,equity,OTC Markets OTCPK,US,USD,True
+NAPD,"NAPC Defense, Inc.",equity,OTC Markets OTCID,US,USD,True
+NBIG,Leverage Shares 2X Long NBIS Daily ETF,etf,NasdaqGM,US,USD,True
+NBKCF,National Bank of Canada,equity,OTC Markets OTCPK,US,USD,True
+NCI,Neo-Concept International Group Holdings Limited,equity,NasdaqCM,US,USD,True
+NCLH,Norwegian Cruise Line Holdings Ltd.,equity,NYSE,US,USD,True
+NDAQ,"Nasdaq, Inc.",equity,NasdaqGS,US,USD,True
+NDSN,Nordson Corporation,equity,NasdaqGS,US,USD,True
+NEE,"NextEra Energy, Inc.",equity,NYSE,US,USD,True
+NEM,Newmont Corporation,equity,NYSE,US,USD,True
+NFEGP,New Fortress Energy Inc. Series A Mandatorily Convertible Preferred Stock,equity,NasdaqGS,US,USD,True
+NFLX,"Netflix, Inc.",equity,NasdaqGS,US,USD,True
+NFTM,"The NFT Marketplace, Inc.",equity,OTC Markets OTCID,US,USD,True
+NGCG,"New Generation Consumer Group, Inc.",equity,OTC Markets OTCID,US,USD,True
+NGG,National Grid plc,equity,NYSE,US,USD,True
+NGKSY,"Niterra Co., Ltd.",equity,OTC Markets OTCPK,US,USD,True
+NI,NiSource Inc.,equity,NYSE,US,USD,True
+NIV,NIV,equity,NYSE American,US,USD,True
+NKE,"NIKE, Inc.",equity,NYSE,US,USD,True
+NMNZF,Nortec Minerals Corp.,equity,OTC Markets OTCPK,US,USD,True
+NMREF,Namibia Critical Metals Inc.,equity,OTC Markets OTCQB,US,USD,True
+NMRK,"Newmark Group, Inc.",equity,NasdaqGS,US,USD,True
+NNMTF,Nine Entertainment Co. Holdings Limited,equity,OTC Markets OTCPK,US,USD,True
+NOC,Northrop Grumman Corporation,equity,NYSE,US,USD,True
+NOW,"ServiceNow, Inc.",equity,NYSE,US,USD,True
+NPB,"Northpointe Bancshares, Inc.",equity,NYSE,US,USD,True
+NRG,"NRG Energy, Inc.",equity,NYSE,US,USD,True
+NSANF,"Nissan Motor Co., Ltd.",equity,OTC Markets OTCPK,US,USD,True
+NSC,Norfolk Southern Corporation,equity,NYSE,US,USD,True
+NSGP,"NewStream Energy Technologies Group, Inc.",equity,OTC Markets OTCPK,US,USD,True
+NSMG,"National Storm Management, Inc.",equity,OTC Markets OTCPK,US,USD,True
+NTAP,"NetApp, Inc.",equity,NasdaqGS,US,USD,True
+NTRS,Northern Trust Corporation,equity,NasdaqGS,US,USD,True
+NUE,Nucor Corporation,equity,NYSE,US,USD,True
+NUSC,Nuveen ESG Small-Cap ETF,etf,Cboe US,US,USD,True
+NV,NV,equity,NasdaqGS,US,USD,True
+NVD,Graniteshares 2x Short NVDA Daily ETF,etf,NasdaqGM,US,USD,True
+NVDA,NVIDIA Corporation,equity,NasdaqGS,US,USD,True
+NVOS,"Novo Integrated Sciences, Inc.",equity,OTC Markets OTCPK,US,USD,True
+NVPLF,Nevaro Capital Corporation,equity,OTC Markets OTCPK,US,USD,True
+NVR,"NVR, Inc.",equity,NYSE,US,USD,True
+NWS,News Corporation,equity,NasdaqGS,US,USD,True
+NWSA,News Corporation,equity,NasdaqGS,US,USD,True
+NXFTY,Next 15 Group plc,equity,OTC Markets OTCPK,US,USD,True
+NXP,Nuveen Select Tax-Free Income Portfolio,equity,NYSE,US,USD,True
+NXPI,NXP Semiconductors N.V.,equity,NasdaqGS,US,USD,True
+O,Realty Income Corporation,equity,NYSE,US,USD,True
+ODFL,"Old Dominion Freight Line, Inc.",equity,NasdaqGS,US,USD,True
+OHM,OHM,equity,NasdaqGS,US,USD,True
+OKE,"ONEOK, Inc.",equity,NYSE,US,USD,True
+OLN,Olin Corporation,equity,NYSE,US,USD,True
+OMC,Omnicom Group Inc.,equity,NYSE,US,USD,True
+OMH,Ohmyhome Limited,equity,NasdaqCM,US,USD,True
+ON,ON Semiconductor Corporation,equity,NasdaqGS,US,USD,True
+OPPJ,WisdomTree Japan Opportunities Fund,etf,NasdaqGM,US,USD,True
+ORCL,Oracle Corporation,equity,NYSE,US,USD,True
+ORLY,"O'Reilly Automotive, Inc.",equity,NasdaqGS,US,USD,True
+OSW,OneSpaWorld Holdings Limited,equity,NasdaqCM,US,USD,True
+OTIS,Otis Worldwide Corporation,equity,NYSE,US,USD,True
+OXY,Occidental Petroleum Corporation,equity,NYSE,US,USD,True
+P,"Everpure, Inc.",equity,NYSE,US,USD,True
+PABD,iShares Paris-Aligned Climate Optimized MSCI World ex USA ETF,etf,NasdaqGM,US,USD,True
+PALOW,Paloma Acquisition Corp I,equity,NasdaqGM,US,USD,True
+PANG,Leverage Shares 2X Long PANW Daily ETF,etf,NasdaqGM,US,USD,True
+PANW,"Palo Alto Networks, Inc.",equity,NasdaqGS,US,USD,True
+PAR,PAR Technology Corporation,equity,NYSE,US,USD,True
+PARR,"Par Pacific Holdings, Inc.",equity,NYSE,US,USD,True
+PAYX,"Paychex, Inc.",equity,NasdaqGS,US,USD,True
+PBI,Pitney Bowes Inc.,equity,NYSE,US,USD,True
+PBJN,PGIM S&P 500 Buffer 20 ETF - June,etf,Cboe US,US,USD,True
+PCAR,PACCAR Inc,equity,NasdaqGS,US,USD,True
+PCG,PG&E Corporation,equity,NYSE,US,USD,True
+PCLI,Protocall Technologies Inc.,equity,OTC Markets OTCID,US,USD,True
+PCRDF,PCA Corporation,equity,OTC Markets OTCPK,US,USD,True
+PCSA,"Processa Pharmaceuticals, Inc.",equity,NasdaqCM,US,USD,True
+PCSG,Polen 5Perspectives Small-Mid Growth ETF,etf,NYSEArca,US,USD,True
+PCST,Pure Capital Solutions Inc.,equity,OTC Markets OTCPK,US,USD,True
+PDS,Precision Drilling Corporation,equity,NYSE,US,USD,True
+PEG,Public Service Enterprise Group Incorporated,equity,NYSE,US,USD,True
+PEGRY,Pennon Group Plc,equity,OTC Markets OTCPK,US,USD,True
+PELAF,Pelican AI Corp.,equity,OTC Markets OTCPK,US,USD,True
+PENN,"PENN Entertainment, Inc.",equity,NasdaqGS,US,USD,True
+PEP,"PepsiCo, Inc.",equity,NasdaqGS,US,USD,True
+PFE,Pfizer Inc.,equity,NYSE,US,USD,True
+PFG,"Principal Financial Group, Inc.",equity,NasdaqGS,US,USD,True
+PG,The Procter & Gamble Company,equity,NYSE,US,USD,True
+PGR,The Progressive Corporation,equity,NYSE,US,USD,True
+PH,Parker-Hannifin Corporation,equity,NYSE,US,USD,True
+PHM,"PulteGroup, Inc.",equity,NYSE,US,USD,True
+PHNMF,Phenom Resources Corp.,equity,OTC Markets OTCQX,US,USD,True
+PIFMY,PT Indofood Sukses Makmur Tbk,equity,OTC Markets OTCPK,US,USD,True
+PITPF,PT Indocement Tunggal Prakarsa Tbk,equity,OTC Markets OTCPK,US,USD,True
+PJAN,Innovator U.S. Equity Power Buffer ETF - January,etf,Cboe US,US,USD,True
+PKG,Packaging Corporation of America,equity,NYSE,US,USD,True
+PKRKY,PT Krakatau Steel (Persero) Tbk,equity,OTC Markets OTCPK,US,USD,True
+PLD,"Prologis, Inc.",equity,NYSE,US,USD,True
+PLFF,"Orpheum Property, Inc.",equity,OTC Markets OTCPK,US,USD,True
+PLLMF,Edge Copper Corporation,equity,OTC Markets OTCPK,US,USD,True
+PLTR,Palantir Technologies Inc.,equity,NasdaqGS,US,USD,True
+PM,Philip Morris International Inc.,equity,NYSE,US,USD,True
+PMAP,PGIM S&P 500 Max Buffer ETF - April,etf,Cboe US,US,USD,True
+PMDKF,PT. Mitra Adiperkasa Tbk,equity,OTC Markets OTCPK,US,USD,True
+PMMBF,Pembina Pipeline Corporation CUM PFD SER A 21,equity,OTC Markets OTCPK,US,USD,True
+PNC,"The PNC Financial Services Group, Inc.",equity,NYSE,US,USD,True
+PNMXO,Public Service Company of New Mexico PFD 4.58%,equity,OTC Markets OTCPK,US,USD,True
+PNR,Pentair plc,equity,NYSE,US,USD,True
+PNW,Pinnacle West Capital Corporation,equity,NYSE,US,USD,True
+PO,PO,equity,NasdaqGS,US,USD,True
+POAS,Phaos Technology Holdings (Caym,equity,NYSE American,US,USD,True
+PODD,Insulet Corporation,equity,NasdaqGS,US,USD,True
+POSAF,POSaBIT Systems Corporation,equity,OTC Markets OTCQB,US,USD,True
+POSC,Positron Corporation,equity,OTC Markets OTCID,US,USD,True
+PPG,"PPG Industries, Inc.",equity,NYSE,US,USD,True
+PPL,PPL Corporation,equity,NYSE,US,USD,True
+PROSY,Prosus N.V.,equity,OTC Markets OTCPK,US,USD,True
+PRU,"Prudential Financial, Inc.",equity,NYSE,US,USD,True
+PRXRF,Purpose Investments Inc - Purpose XRP ETF,etf,OTC Markets OTCPK,US,USD,True
+PSA,Public Storage,equity,NYSE,US,USD,True
+PSIL,AdvisorShares Psychedelics ETF,etf,NYSEArca,US,USD,True
+PSKY,Paramount Skydance Corp,equity,NasdaqGS,US,USD,True
+PSX,Phillips 66,equity,NYSE,US,USD,True
+PTAC,Patriot Acquisition Corp.,equity,NasdaqGM,US,USD,True
+PTC,PTC Inc.,equity,NasdaqGS,US,USD,True
+PUKPF,Prudential plc,equity,OTC Markets OTCPK,US,USD,True
+PWR,"Quanta Services, Inc.",equity,NYSE,US,USD,True
+PYPL,"PayPal Holdings, Inc.",equity,NasdaqGS,US,USD,True
+Q,"Qnity Electronics, Inc.",equity,NYSE,US,USD,True
+QBTS,D-Wave Quantum Inc.,equity,NasdaqGS,US,USD,True
+QCOM,QUALCOMM Incorporated,equity,NasdaqGS,US,USD,True
+QFF,Qualivian Focus Fund ETF,etf,NasdaqGM,US,USD,True
+QFLR,Innovator Nasdaq-100 Managed Floor ETF,etf,NYSEArca,US,USD,True
+QGEN,Qiagen N.V.,equity,NYSE,US,USD,True
+QNXC,"QENEX Communications, Inc.",equity,OTC Markets OTCPK,US,USD,True
+QQDN,ProShares UltraShort QQQ Mega,etf,NasdaqGM,US,USD,True
+QQQ,Invesco QQQ Trust,etf,NasdaqGM,US,USD,True
+QQQI,NEOS NASDAQ-100(R) High Income ETF,etf,NasdaqGM,US,USD,True
+QWTR,"Quest Water Global, Inc.",equity,OTC Markets OTCPK,US,USD,True
+QXL,Quantum X Labs Inc.,equity,NasdaqCM,US,USD,True
+RADLF,Radial Research Corp.,equity,OTC Markets OTCPK,US,USD,True
+RAFE,PIMCO RAFI ESG U.S. ETF PIMCO RAFI ESG U.S. ETF,etf,NYSEArca,US,USD,True
+RBCL,"RBC Life Sciences, Inc.",equity,OTC Markets OTCPK,US,USD,True
+RCL,Royal Caribbean Cruises Ltd.,equity,NYSE,US,USD,True
+RCVHS,"RSE Archive, LLC",equity,OTC Markets OTCPK,US,USD,True
+REBN,"Reborn Coffee, Inc.",equity,NasdaqCM,US,USD,True
+REEEF,RareX Limited,equity,OTC Markets OTCPK,US,USD,True
+REG,Regency Centers Corporation,equity,NasdaqGS,US,USD,True
+REGN,"Regeneron Pharmaceuticals, Inc.",equity,NasdaqGS,US,USD,True
+REMG,Russell Investments Emerging Markets Equity ETF,etf,NasdaqGM,US,USD,True
+RF,Regions Financial Corporation,equity,NYSE,US,USD,True
+RFAM,RF Acquisition Corp III,equity,NasdaqGM,US,USD,True
+RGNLF,Regional S.A.B. de C.V.,equity,OTC Markets OTCPK,US,USD,True
+RGR,"Sturm, Ruger & Company, Inc.",equity,NYSE,US,USD,True
+RITPF,RIT Capital Partners Plc,equity,OTC Markets OTCPK,US,USD,True
+RIVX,Rivex Technology Corp.,equity,OTC Markets OTCPK,US,USD,True
+RJF,"Raymond James Financial, Inc.",equity,NYSE,US,USD,True
+RKTO,Rocket One Inc.,equity,NasdaqCM,US,USD,True
+RL,Ralph Lauren Corporation,equity,NYSE,US,USD,True
+RMD,ResMed Inc.,equity,NYSE,US,USD,True
+RMVEY,Rightmove plc,equity,OTC Markets OTCPK,US,USD,True
+RMYHY,Ramsay Health Care Limited,equity,OTC Markets OTCPK,US,USD,True
+RNGG,Reno Gold Corporation,equity,OTC Markets OTCPK,US,USD,True
+ROCLF,"Royal Olympic Cruise Lines, Inc.",equity,OTC Markets OTCPK,US,USD,True
+ROK,"Rockwell Automation, Inc.",equity,NYSE,US,USD,True
+ROL,"Rollins, Inc.",equity,NYSE,US,USD,True
+ROP,"Roper Technologies, Inc.",equity,NasdaqGS,US,USD,True
+ROST,"Ross Stores, Inc.",equity,NasdaqGS,US,USD,True
+RPGLF,Regent Pacific Group Limited,equity,OTC Markets OTCPK,US,USD,True
+RQI,"Cohen & Steers Quality Income Realty Fund, Inc.",equity,NYSE,US,USD,True
+RSCF,"Reflect Scientific, Inc.",equity,OTC Markets OTCID,US,USD,True
+RSEAS,"RSE Archive, LLC - Membership Interests Series - 00Brady 2000 Tom Brady Rookie Card Fund",etf,OTC Markets OTCPK,US,USD,True
+RSG,"Republic Services, Inc.",equity,NYSE,US,USD,True
+RSPF,Invesco S&P 500 Equal Weight Financials ETF,etf,NYSEArca,US,USD,True
+RTHCS,RSE COLLECTION LLC - MEMBERSHIP INT SER #105.ETH,etf,OTC Markets Grey,US,USD,True
+RTX,RTX Corporation,equity,NYSE,US,USD,True
+RVTY,"Revvity, Inc.",equity,NYSE,US,USD,True
+RYM,"RYTHM, Inc.",equity,NasdaqCM,US,USD,True
+RYPPF,RYU Apparel Inc.,equity,OTC Markets OTCPK,US,USD,True
+S,"SentinelOne, Inc.",equity,NYSE,US,USD,True
+SAUHF,Straumann Holding AG,equity,OTC Markets OTCPK,US,USD,True
+SBAC,SBA Communications Corporation,equity,NasdaqGS,US,USD,True
+SBSW,Sibanye Stillwater Limited,equity,NYSE,US,USD,True
+SBUX,Starbucks Corporation,equity,NasdaqGS,US,USD,True
+SCHC,Schwab International Small-Cap Equity ETF,etf,NYSEArca,US,USD,True
+SCHD,Schwab U.S. Dividend Equity ETF,etf,NYSEArca,US,USD,True
+SCHH,Schwab U.S. REIT ETF,etf,NYSEArca,US,USD,True
+SCHW,The Charles Schwab Corporation,equity,NYSE,US,USD,True
+SCQCU,SPACCircle Acquisition Corp.,equity,NasdaqGM,US,USD,True
+SCSB,Sterling Capital Short Duration Bond ETF,etf,Cboe US,US,USD,True
+SDEM,Global X MSCI SuperDividend Emerging Markets ETF,etf,NYSEArca,US,USD,True
+SDTHF,Sdiptech AB (publ),equity,OTC Markets OTCPK,US,USD,True
+SEELQ,"Seelos Therapeutics, Inc.",equity,OTC Markets OTCPK,US,USD,True
+SEOAY,Stora Enso Oyj,equity,OTC Markets OTCQX,US,USD,True
+SEOFF,Stora Enso Oyj,equity,OTC Markets OTCQX,US,USD,True
+SESPF,SeSa S.p.A.,equity,OTC Markets OTCPK,US,USD,True
+SGRW,Harbor Active Small Cap Growth ETF,etf,NYSEArca,US,USD,True
+SHGR,Success Holding Group Corp. USA,equity,OTC Markets OTCPK,US,USD,True
+SHNDY,Schindler Holding AG,equity,OTC Markets OTCPK,US,USD,True
+SHOP,Shopify Inc.,equity,NasdaqGS,US,USD,True
+SHW,The Sherwin-Williams Company,equity,NYSE,US,USD,True
+SHWDY,Resonac Holdings Corporation,equity,OTC Markets OTCPK,US,USD,True
+SIND,Sinda Ltd.,equity,NYSE,US,USD,True
+SIRZF,SIR Royalty Income Fund,equity,OTC Markets OTCPK,US,USD,True
+SJM,The J. M. Smucker Company,equity,NYSE,US,USD,True
+SKBNF,Shikun & Binui Ltd.,equity,OTC Markets OTCPK,US,USD,True
+SKLUY,Skellerup Holdings Limited,equity,OTC Markets OTCPK,US,USD,True
+SKM,"SK Telecom Co., Ltd.",equity,NYSE,US,USD,True
+SLB,SLB N.V.,equity,NYSE,US,USD,True
+SLNLF,Stella International Holdings Limited,equity,OTC Markets OTCPK,US,USD,True
+SLV,iShares Silver Trust,etf,NYSEArca,US,USD,True
+SMCI,"Super Micro Computer, Inc.",equity,NasdaqGS,US,USD,True
+SMDRF,Sierra Madre Gold and Silver Ltd.,equity,OTC Markets OTCQX,US,USD,True
+SMTGF,SMA Solar Technology AG,equity,OTC Markets OTCPK,US,USD,True
+SNA,Snap-on Incorporated,equity,NYSE,US,USD,True
+SNAX,"Stryve Foods, Inc.",equity,OTC Markets OTCPK,US,USD,True
+SNDK,Sandisk Corporation,equity,NasdaqGS,US,USD,True
+SNPS,"Synopsys, Inc.",equity,NasdaqGS,US,USD,True
+SNPW,Sun Pacific Holding Corp.,equity,OTC Markets OTCPK,US,USD,True
+SO,The Southern Company,equity,NYSE,US,USD,True
+SOFI,"SoFi Technologies, Inc.",equity,NasdaqGS,US,USD,True
+SOLV,Solventum Corporation,equity,NYSE,US,USD,True
+SOMC,"Southern Michigan Bancorp, Inc.",equity,OTC Markets OTCID,US,USD,True
+SPARF,Spark Energy Minerals Inc.,equity,OTC Markets OTCPK,US,USD,True
+SPG,"Simon Property Group, Inc.",equity,NYSE,US,USD,True
+SPGI,S&P Global Inc.,equity,NYSE,US,USD,True
+SPL,Starpharma Pooled Development,equity,NasdaqGS,US,USD,True
+SPOT,Spotify Technology S.A.,equity,NYSE,US,USD,True
+SPXV,ProShares S&P 500 ex-Health Care ETF,etf,NYSEArca,US,USD,True
+SPY,State Street SPDR S&P 500 ETF Trust,etf,NYSEArca,US,USD,True
+SRCRF,Scorpio Gold Corporation,equity,OTC Markets OTCQB,US,USD,True
+SRE,Sempra,equity,NYSE,US,USD,True
+SRHR,SRH REIT Covered Call ETF,etf,NYSEArca,US,USD,True
+SRSG,"Spirits Time International, Inc.",equity,OTC Markets OTCPK,US,USD,True
+SRV,NXG Cushing Midstream Energy Fund,equity,NYSE,US,USD,True
+STBFF,Suntory Beverage & Food Limited,equity,OTC Markets OTCPK,US,USD,True
+STC,Stewart Information Services Corporation,equity,NYSE,US,USD,True
+STE,STERIS plc,equity,NYSE,US,USD,True
+STKCF,"Strike Group Co., Ltd.",equity,OTC Markets OTCPK,US,USD,True
+STLD,"Steel Dynamics, Inc.",equity,NasdaqGS,US,USD,True
+STT,State Street Corporation,equity,NYSE,US,USD,True
+STX,Seagate Technology Holdings plc,equity,NasdaqGS,US,USD,True
+STZ,"Constellation Brands, Inc.",equity,NYSE,US,USD,True
+SUIAF,"Substrate Artificial Inteligence, S.A.",equity,OTC Markets OTCPK,US,USD,True
+SVCBF,Svenska Cellulosa Aktiebolaget SCA (publ),equity,OTC Markets OTCPK,US,USD,True
+SVUHF,SRIVARU Holding Limited,equity,OTC Markets OTCPK,US,USD,True
+SW,Smurfit Westrock Plc,equity,NYSE,US,USD,True
+SWK,"Stanley Black & Decker, Inc.",equity,NYSE,US,USD,True
+SWKS,"Skyworks Solutions, Inc.",equity,NasdaqGS,US,USD,True
+SWPFF,Swire Properties Limited,equity,OTC Markets OTCPK,US,USD,True
+SWRL,"U-Swirl, Inc.",equity,OTC Markets OTCPK,US,USD,True
+SYF,Synchrony Financial,equity,NYSE,US,USD,True
+SYK,Stryker Corporation,equity,NYSE,US,USD,True
+SYY,Sysco Corporation,equity,NYSE,US,USD,True
+SZZLR,Sizzle Acquisition Corp. II,equity,NasdaqGM,US,USD,True
+T,AT&T Inc.,equity,NYSE,US,USD,True
+TAP,Molson Coors Beverage Company,equity,NYSE,US,USD,True
+TBBA,"TEB Bancorp, Inc",equity,OTC Markets OTCID,US,USD,True
+TCEFF,Terra Clean Energy Corp.,equity,OTC Markets OTCQB,US,USD,True
+TCRI,"TechCom, Inc.",equity,OTC Markets OTCPK,US,USD,True
+TCVNF,Tocvan Ventures Corp.,equity,OTC Markets OTCQB,US,USD,True
+TDG,TransDigm Group Incorporated,equity,NYSE,US,USD,True
+TDY,Teledyne Technologies Incorporated,equity,NYSE,US,USD,True
+TECH,Bio-Techne Corporation,equity,NasdaqGS,US,USD,True
+TECK,Teck Resources Limited,equity,NYSE,US,USD,True
+TEL,TE Connectivity plc,equity,NYSE,US,USD,True
+TER,"Teradyne, Inc.",equity,NasdaqGS,US,USD,True
+TEXG,"Terax Energy, Inc.",equity,OTC Markets OTCPK,US,USD,True
+TFC,Truist Financial Corporation,equity,NYSE,US,USD,True
+TFI,State Street SPDR Nuveen ICE Municipal Bond ETF,etf,NYSEArca,US,USD,True
+TGLS,Tecnoglass Holdings Inc.,equity,NYSE,US,USD,True
+TGNOF,Trigano S.A.,equity,OTC Markets OTCPK,US,USD,True
+TGSHF,Mercanto Holdings Inc.,equity,OTC Markets OTCPK,US,USD,True
+TGT,Target Corporation,equity,NYSE,US,USD,True
+THCH,TH International Limited,equity,NasdaqCM,US,USD,True
+THEPF,Thermador Groupe SA,equity,OTC Markets OTCPK,US,USD,True
+TIIV,AAM Todd International Intrinsic Value ETF,etf,NYSEArca,US,USD,True
+TJX,"The TJX Companies, Inc.",equity,NYSE,US,USD,True
+TKHIF,Takara Holdings Inc.,equity,OTC Markets OTCPK,US,USD,True
+TKO,"TKO Group Holdings, Inc.",equity,NYSE,US,USD,True
+TKYVY,Türkiye Vakiflar Bankasi Türk Anonim Ortakligi,equity,OTC Markets OTCPK,US,USD,True
+TLPC,"Telpac Industries, Inc.",equity,OTC Markets OTCPK,US,USD,True
+TLT,iShares 20+ Year Treasury Bond ETF,etf,NasdaqGM,US,USD,True
+TLTX,Global X Treasury Bond Enhanced Income ETF,etf,Cboe US,US,USD,True
+TM,Toyota Motor Corporation,equity,NYSE,US,USD,True
+TMFC,Motley Fool 100 Index ETF,etf,Cboe US,US,USD,True
+TMO,Thermo Fisher Scientific Inc.,equity,NYSE,US,USD,True
+TMSNY,Temenos AG,equity,OTC Markets OTCPK,US,USD,True
+TMUS,"T-Mobile US, Inc.",equity,NasdaqGS,US,USD,True
+TNGNQ,"Tengion, Inc.",equity,OTC Markets OTCPK,US,USD,True
+TNYZF,Tiny Ltd.,equity,OTC Markets OTCQX,US,USD,True
+TOSCF,Tosoh Corporation,equity,OTC Markets OTCPK,US,USD,True
+TPET,Trio Petroleum Corp.,equity,NYSE American,US,USD,True
+TPL,Texas Pacific Land Corporation,equity,NYSE,US,USD,True
+TPR,"Tapestry, Inc.",equity,NYSE,US,USD,True
+TRCK,"Track Group, Inc.",equity,OTC Markets OTCQB,US,USD,True
+TRGP,Targa Resources Corp.,equity,NYSE,US,USD,True
+TRLM,"Truleum, Inc.",equity,OTC Markets OTCPK,US,USD,True
+TRMB,Trimble Inc.,equity,NasdaqGS,US,USD,True
+TROW,"T. Rowe Price Group, Inc.",equity,NasdaqGS,US,USD,True
+TRV,"The Travelers Companies, Inc.",equity,NYSE,US,USD,True
+TS,Tenaris S.A.,equity,NYSE,US,USD,True
+TSCO,Tractor Supply Company,equity,NasdaqGS,US,USD,True
+TSHA,"Taysha Gene Therapies, Inc.",equity,NasdaqGS,US,USD,True
+TSLA,"Tesla, Inc.",equity,NasdaqGS,US,USD,True
+TSM,Taiwan Semiconductor Manufacturing Company Limited,equity,NYSE,US,USD,True
+TSN,"Tyson Foods, Inc.",equity,NYSE,US,USD,True
+TSNDF,TerrAscend Corp.,equity,OTC Markets OTCQX,US,USD,True
+TSPG,TGI Solar Power Group Inc.,equity,OTC Markets OTCID,US,USD,True
+TSUKY,"Toyo Suisan Kaisha, Ltd.",equity,OTC Markets OTCPK,US,USD,True
+TT,Trane Technologies plc,equity,NYSE,US,USD,True
+TTD,"The Trade Desk, Inc.",equity,NasdaqGM,US,USD,True
+TTUUF,Tokyu Fudosan Holdings Corporation,equity,OTC Markets OTCPK,US,USD,True
+TTW,TTW,equity,NasdaqGS,US,USD,True
+TTWO,"Take-Two Interactive Software, Inc.",equity,NasdaqGS,US,USD,True
+TXN,Texas Instruments Incorporated,equity,NasdaqGS,US,USD,True
+TXT,Textron Inc.,equity,NYSE,US,USD,True
+TYD,Direxion Daily 7-10 Year Treasury Bull 3X Shares,etf,NYSEArca,US,USD,True
+TYEKF,thyssenkrupp AG,equity,OTC Markets OTCPK,US,USD,True
+TYL,"Tyler Technologies, Inc.",equity,NYSE,US,USD,True
+TYPMF,Tyro Payments Limited,equity,OTC Markets OTCPK,US,USD,True
+TZPC,ThermaFreeze Products Corporation,equity,OTC Markets OTCID,US,USD,True
+UAL,"United Airlines Holdings, Inc.",equity,NasdaqGS,US,USD,True
+UBER,"Uber Technologies, Inc.",equity,NYSE,US,USD,True
+UDR,"UDR, Inc.",equity,NYSE,US,USD,True
+UHS,"Universal Health Services, Inc.",equity,NYSE,US,USD,True
+UL,Unilever PLC,equity,NYSE,US,USD,True
+ULTA,"Ulta Beauty, Inc.",equity,NasdaqGS,US,USD,True
+UNDR,UnderSea Recovery Corporation,equity,OTC Markets OTCPK,US,USD,True
+UNH,UnitedHealth Group Incorporated,equity,NYSE,US,USD,True
+UNP,Union Pacific Corporation,equity,NYSE,US,USD,True
+UPS,"United Parcel Service, Inc.",equity,NYSE,US,USD,True
+URI,"United Rentals, Inc.",equity,NYSE,US,USD,True
+USB,U.S. Bancorp,equity,NYSE,US,USD,True
+USLV,Direxion Daily Silver Bull 2X ETF,etf,NYSEArca,US,USD,True
+UTWO,F/m US Treasury 2 Year Note ETF,etf,NasdaqGM,US,USD,True
+UZX,Linkage Global Inc,equity,NasdaqCM,US,USD,True
+V,Visa Inc.,equity,NYSE,US,USD,True
+VACBF,Nykode Therapeutics AS,equity,OTC Markets OTCPK,US,USD,True
+VCV,Invesco California Value Municipal Income Trust,equity,NYSE,US,USD,True
+VEEV,Veeva Systems Inc.,equity,NYSE,US,USD,True
+VEMLF,Venture Corporation Limited,equity,OTC Markets OTCPK,US,USD,True
+VEMY,Virtus Stone Harbor Emerging Markets High Yield Bond ETF,etf,NYSEArca,US,USD,True
+VETZ,Academy Veteran Bond ETF,etf,NYSEArca,US,USD,True
+VFMV,Vanguard U.S. Minimum Volatility ETF ETF Shares,etf,Cboe US,US,USD,True
+VGFAF,VANECK UCITS ETFS PLC,etf,OTC Markets OTCPK,US,USD,True
+VICI,VICI Properties Inc.,equity,NYSE,US,USD,True
+VIDI,Vident International Equity Strategy ETF,etf,NYSEArca,US,USD,True
+VIV,Telefônica Brasil S.A.,equity,NYSE,US,USD,True
+VLNT,"Vallant Financial, Inc.",equity,OTC Markets OTCQX,US,USD,True
+VLO,Valero Energy Corporation,equity,NYSE,US,USD,True
+VLTO,Veralto Corporation,equity,NYSE,US,USD,True
+VMAX,Hartford US Value ETF,etf,Cboe US,US,USD,True
+VMC,Vulcan Materials Company,equity,NYSE,US,USD,True
+VNRFY,Vienna Insurance Group AG,equity,OTC Markets OTCPK,US,USD,True
+VNTRF,Venator Materials PLC,equity,OTC Markets OTCPK,US,USD,True
+VO,Vanguard Morningstar Mid-Cap ETF,etf,NYSEArca,US,USD,True
+VOD,Vodafone Group Public Limited Company,equity,NasdaqGS,US,USD,True
+VOLVF,AB Volvo (publ),equity,OTC Markets OTCPK,US,USD,True
+VOO,Vanguard S&P 500 ETF,etf,NYSEArca,US,USD,True
+VOSSY,Vossloh AG,equity,OTC Markets OTCPK,US,USD,True
+VRRM,Verra Mobility Corporation,equity,NasdaqCM,US,USD,True
+VRSK,"Verisk Analytics, Inc.",equity,NasdaqGS,US,USD,True
+VRSN,"VeriSign, Inc.",equity,NasdaqGS,US,USD,True
+VRT,Vertiv Holdings Co,equity,NYSE,US,USD,True
+VRTX,Vertex Pharmaceuticals Incorporated,equity,NasdaqGS,US,USD,True
+VRVR,Virtual Interactive Technologies Corp.,equity,OTC Markets OTCPK,US,USD,True
+VST,Vistra Corp.,equity,NYSE,US,USD,True
+VTEPF,Videndum Plc,equity,OTC Markets OTCPK,US,USD,True
+VTI,Vanguard Morningstar Total Stock Market ETF,etf,NYSEArca,US,USD,True
+VTR,"Ventas, Inc.",equity,NYSE,US,USD,True
+VTRS,Viatris Inc.,equity,NasdaqGS,US,USD,True
+VTYMF,Victory Metals Limited,equity,OTC Markets OTCPK,US,USD,True
+VYX,NCR Voyix Corporation,equity,NYSE,US,USD,True
+VZ,Verizon Communications Inc.,equity,NYSE,US,USD,True
+VZTCF,Vaultz Capital Plc,equity,OTC Markets OTCQB,US,USD,True
+WAB,Westinghouse Air Brake Technologies Corporation,equity,NYSE,US,USD,True
+WAT,Waters Corporation,equity,NYSE,US,USD,True
+WBD,Warner Bros. Discovery Inc,equity,NasdaqGS,US,USD,True
+WBRE,"Wild Brush Energy, Inc.",equity,OTC Markets OTCPK,US,USD,True
+WCUI,"Wellness Center USA, Inc.",equity,OTC Markets OTCPK,US,USD,True
+WDAY,"Workday, Inc.",equity,NasdaqGS,US,USD,True
+WDC,Western Digital Corporation,equity,NasdaqGS,US,USD,True
+WEC,"WEC Energy Group, Inc.",equity,NYSE,US,USD,True
+WELL,Welltower Inc.,equity,NYSE,US,USD,True
+WEXPF,Western Exploration Inc.,equity,OTC Markets OTCQX,US,USD,True
+WFC,Wells Fargo & Company,equity,NYSE,US,USD,True
+WGO,"Winnebago Industries, Inc.",equity,NYSE,US,USD,True
+WM,"Waste Management, Inc.",equity,NYSE,US,USD,True
+WMB,"The Williams Companies, Inc.",equity,NYSE,US,USD,True
+WMK,"Weis Markets, Inc.",equity,NYSE,US,USD,True
+WMT,Walmart Inc.,equity,NasdaqGS,US,USD,True
+WPNTF,Warpaint London PLC,equity,OTC Markets OTCQX,US,USD,True
+WRB,W. R. Berkley Corporation,equity,NYSE,US,USD,True
+WRTBF,Wärtsilä Oyj Abp,equity,OTC Markets OTCPK,US,USD,True
+WSM,"Williams-Sonoma, Inc.",equity,NYSE,US,USD,True
+WSPCF,W-SCOPE Corporation,equity,OTC Markets OTCPK,US,USD,True
+WST,"West Pharmaceutical Services, Inc.",equity,NYSE,US,USD,True
+WTW,Willis Towers Watson Public Limited Company,equity,NasdaqGS,US,USD,True
+WW,"WW International, Inc.",equity,NasdaqGM,US,USD,True
+WXIBF,WuXi Biologics (Cayman) Inc.,equity,OTC Markets OTCPK,US,USD,True
+WY,Weyerhaeuser Company,equity,NYSE,US,USD,True
+WYNN,"Wynn Resorts, Limited",equity,NasdaqGS,US,USD,True
+XBOX,Roundhill Box Spread ETF,etf,Cboe US,US,USD,True
+XCOM,Corgi All Commodities 2x Daily ETF,etf,Cboe US,US,USD,True
+XEL,Xcel Energy Inc.,equity,NasdaqGS,US,USD,True
+XES,State Street SPDR S&P Oil & Gas Equipment & Services ETF,etf,NYSEArca,US,USD,True
+XLAB,Exascale Labs Holdings Inc.,equity,NasdaqGM,US,USD,True
+XLB,State Street Materials Select Sector SPDR ETF,etf,NYSEArca,US,USD,True
+XLC,State Street Communication Services Select Sector SPDR ETF,etf,NYSEArca,US,USD,True
+XLE,State Street Energy Select Sector SPDR ETF,etf,NYSEArca,US,USD,True
+XLF,State Street Financial Select Sector SPDR ETF,etf,NYSEArca,US,USD,True
+XLI,State Street Industrial Select Sector SPDR ETF,etf,NYSEArca,US,USD,True
+XLK,State Street Technology Select Sector SPDR ETF,etf,NYSEArca,US,USD,True
+XLP,State Street Consumer Staples Select Sector SPDR ETF,etf,NYSEArca,US,USD,True
+XLRE,State Street Real Estate Select Sector SPDR ETF,etf,NYSEArca,US,USD,True
+XLU,State Street Utilities Select Sector SPDR ETF,etf,NYSEArca,US,USD,True
+XLV,State Street Health Care Select Sector SPDR ETF,etf,NYSEArca,US,USD,True
+XLY,State Street Consumer Discretionary Select Sector SPDR ETF,etf,NYSEArca,US,USD,True
+XMHQ,Invesco S&P MidCap Quality ETF,etf,NYSEArca,US,USD,True
+XOM,ExxonMobil Holdings Corporation,equity,NYSE,US,USD,True
+XRN,Chiron Real Estate Inc.,equity,NYSE,US,USD,True
+XSW,State Street SPDR S&P Software & Services ETF,etf,NYSEArca,US,USD,True
+XTPT,Xtra Energy Corp.,equity,OTC Markets OTCID,US,USD,True
+XYL,Xylem Inc.,equity,NYSE,US,USD,True
+XYLD,Global X S&P 500 Covered Call ETF,etf,NYSEArca,US,USD,True
+XYZ,"Block, Inc.",equity,NYSE,US,USD,True
+YSS,"York Space Systems, Inc.",equity,NYSE,US,USD,True
+YUM,"Yum! Brands, Inc.",equity,NYSE,US,USD,True
+YYAI,AiRWA Inc.,equity,NasdaqCM,US,USD,True
+ZAZZT,ZAZZT,equity,NasdaqGM,US,USD,True
+ZBH,"Zimmer Biomet Holdings, Inc.",equity,NYSE,US,USD,True
+ZBRA,Zebra Technologies Corporation,equity,NasdaqGS,US,USD,True
+ZD,"Ziff Davis, Inc.",equity,NasdaqGS,US,USD,True
+ZECP,Zacks Earnings Consistent Portfolio ETF,etf,Cboe US,US,USD,True
+ZHIXF,Zhixin Group Holding Limited,equity,OTC Markets OTCPK,US,USD,True
+ZIG,The Acquirers Fund ETF,etf,NYSEArca,US,USD,True
+ZMSPF,Zecotek Photonics Inc.,equity,OTC Markets OTCPK,US,USD,True
+ZNKKY,"ZENKOKU HOSHO Co.,Ltd.",equity,OTC Markets OTCPK,US,USD,True
+ZSHGY,Zhongsheng Group Holdings Limited,equity,OTC Markets OTCPK,US,USD,True
+ZTS,Zoetis Inc.,equity,NYSE,US,USD,True

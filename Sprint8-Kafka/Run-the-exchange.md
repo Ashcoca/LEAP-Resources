@@ -34,6 +34,10 @@ One row per topic. Add rows as you need them. Decide the event type each topic h
 | | | | |
 | | | | |
 
+> Topics are named for the **kind of fact**, not the verb: trades (executed trades, both buys and sells), orders (placed, filled, cancelled, order status), accounts (opened, closed, updated), maybe market-data for price ticks.
+
+> When two topics would need to be read together in order by the same consumer, they probably belong in one topic, split by key instead. The partition and the key are where the ordering decision lives, not the topic list.
+
 ### 2. Consumer groups
 
 One row per group. You already know four services will consume events: risk, compliance, notifications, and analytics. Say for each one what it reads and why it needs those events.
@@ -67,3 +71,12 @@ These are things you can take for granted. Do not spend time questioning them.
 5. You choose partition counts when a topic is created. Choose deliberately.
 6. Delivery is at-least-once: a producer that does not hear back will retry.
 7. You have no legacy systems and no maintenance windows. The platform is live from day one.
+
+
+## SURPRISE!
+
+### CARD 1: Market Open Spike
+
+**The surprise:** It is 9:30 AM Eastern on a volatile day. Order volume is 10x yesterday's. Trades are arriving at a rate the risk service has never seen. The team's phones are buzzing: positions are updating late and customers are complaining.
+
+**Kafka concept:** Partitions are the unit of parallelism; one consumer per partition within a group; keys decide which partition an event lands on.

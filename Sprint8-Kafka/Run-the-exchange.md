@@ -75,8 +75,8 @@ These are things you can take for granted. Do not spend time questioning them.
 
 ## SURPRISE!
 
-### CARD 1: Market Open Spike
+### SURPRISE 1: Fraud Detection Joins
 
-**The surprise:** It is 9:30 AM Eastern on a volatile day. Order volume is 10x yesterday's. Trades are arriving at a rate the risk service has never seen. The team's phones are buzzing: positions are updating late and customers are complaining.
+**The surprise:** The security team calls at 11:00. Effective immediately, every trade must also be evaluated by a new fraud detection service. It needs the same trade stream risk sees, in near real time. Meridian's platform is live; there is no maintenance window.
 
-**Kafka concept:** Partitions are the unit of parallelism; one consumer per partition within a group; keys decide which partition an event lands on.
+**Kafka concept:** Consumer groups; each group independently tracks its own offsets; one topic feeds many services.

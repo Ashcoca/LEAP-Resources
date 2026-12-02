@@ -80,3 +80,19 @@ These are things you can take for granted. Do not spend time questioning them.
 **The surprise:** The security team calls at 11:00. Effective immediately, every trade must also be evaluated by a new fraud detection service. Big Dawg Woof Woof's platform is live; there is no maintenance window.
 
 **Kafka concept:** Consumer groups; each group independently tracks its own offsets; one topic feeds many services.
+
+### SURPRISE 2: The Duplicate Order
+
+**The surprise:** A customer swears she was charged twice. Investigation: the network blipped right after her order was sent, the producer never got its acknowledgment, so it retried. Kafka stored both. The consumer processed both. Nothing is broken; this is the system working as designed.
+
+**Kafka concept:** Delivery semantics (at-least-once); the log is immutable and append-only; idempotent consumers; per-key ordering.
+
+### SURPRISE 3: The Risk Service Falls Behind
+
+**The surprise:** Over the following weeks the risk service develops a problem: each risk check now takes 50 milliseconds instead of 5. Its consumer group lag, the gap between the end of the log and the group's current offset, starts at hundreds and climbs into the tens of thousands. Notifications is fine. Risk decisions are being made on data that is minutes old.
+
+### SURPRISE 4: End-of-Day Reconciliation
+
+**The surprise:** At 4:00 PM, finance needs a complete settlement report of every trade today. Bad news: the analytics consumer group crashed at 10:00 AM and nobody noticed until now. Six hours of aggregation are missing.
+
+**Kafka concept:** Delivery semantics (at-least-once); the log is immutable and append-only; idempotent consumers; per-key ordering.

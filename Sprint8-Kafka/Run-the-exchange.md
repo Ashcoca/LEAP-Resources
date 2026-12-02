@@ -1,6 +1,6 @@
 # Run the Exchange
 
-## Meridian Trading design activity
+## Big Dawg Woof Woof Trading design activity
 
 You are the founding engineering team of Big Dawg Woof Woof Trading, a startup building a retail stock-trading platform (sound familiar?) Customers open accounts, place orders, and watch their positions. You are a small startup, you have no legacy systems, and you get to build the event backbone from scratch. Huzzah!
 

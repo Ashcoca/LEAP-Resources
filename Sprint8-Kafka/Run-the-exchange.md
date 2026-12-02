@@ -77,6 +77,6 @@ These are things you can take for granted. Do not spend time questioning them.
 
 ### SURPRISE 1: Fraud Detection Joins
 
-**The surprise:** The security team calls at 11:00. Effective immediately, every trade must also be evaluated by a new fraud detection service. It needs the same trade stream risk sees, in near real time. Big Dawg Woof Woof's platform is live; there is no maintenance window.
+**The surprise:** The security team calls at 11:00. Effective immediately, every trade must also be evaluated by a new fraud detection service. Big Dawg Woof Woof's platform is live; there is no maintenance window.
 
 **Kafka concept:** Consumer groups; each group independently tracks its own offsets; one topic feeds many services.

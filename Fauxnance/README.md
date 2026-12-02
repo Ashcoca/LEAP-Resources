@@ -7,4 +7,4 @@ APIs so utilizing multiples here to fetch market data is nothing out of the ordi
 ## Alternatives
 
 - [Massive API](https://massive.com/docs/rest/stocks/overview#available-endpoints) - Has a free tier with 5 req per minute. Supports fetching chart data and candles.
-- [Finnhub](https://finnhub.io/docs/api/introduction) - 30 API calls/ second limit.
+- [Finnhub](https://finnhub.io/docs/api/introduction) - 30 API calls/minute limit.

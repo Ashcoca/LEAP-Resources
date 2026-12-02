@@ -30,8 +30,8 @@ One row per topic. Add rows as you need them. Decide the event type each topic h
 
 | Topic name | Event it holds (one event type) | Key | Partitions |
 | :--- | :--- | :--- | :--- |
-| | | | |
-| | | | |
+| Orders | Buy/Sell | Ticker (AAPL/TSLA etc) | X |
+| Market-Data |  | | |
 | | | | |
 
 > Topics are named for the **kind of fact**, not the verb: trades (executed trades, both buys and sells), orders (placed, filled, cancelled, order status), accounts (opened, closed, updated), maybe market-data for price ticks.

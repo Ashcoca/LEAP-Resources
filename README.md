@@ -2,6 +2,7 @@
 Resources for the LEAP cohort
 
 ## EXERCISES
+**- [Run the Exchange Group Activity](./Sprint8-Kafka/Run-the-exchange.md)**
 - [Kafka Machine](https://www.conduktor.io/kafka-machine)
 - [Kafka Is Fun](https://kafkaisfun.dev/simulate)
 

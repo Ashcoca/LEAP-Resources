@@ -13,6 +13,8 @@
 - [ ] Swag Got (or something like that, it's spicy)
 - [x] N.C. Seafood Restaurant at the Farmers Market
 - [x] Flying Biscuit Cafe
+- [ ] Bangkok 54 (Thai, Chapel Hill)
+- [ ] Daniels Restaurant(Italian, Apex)
 
 ## Coffee
 

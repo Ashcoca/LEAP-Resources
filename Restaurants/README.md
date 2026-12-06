@@ -11,10 +11,8 @@
 - [ ] Shwarma Stop
 - [x] Chengdu 7
 - [ ] Swag Got (or something like that, it's spicy)
-- [x] N.C. Seafood Restaurant at the Farmers Market
-- [x] Flying Biscuit Cafe
 - [ ] Bangkok 54 (Thai, Chapel Hill)
-- [ ] Daniels Restaurant(Italian, Apex)
+- [ ] Daniels Restaurant (Italian, Apex)
 
 ## Coffee
 
@@ -26,4 +24,14 @@
 - [ ] Bean Trader
 
 ## Ice Cream / Pastries
-- [x] Andias 
+- [x] Andias
+
+### Other
+
+Off book visits
+
+- Doc B's
+- Salt and Cypress Kitchen (recommended, everything we got was great ++fried green tomatoes)
+- Sea Level Coffee + Kitchen (heavy food, but great)
+- N.C. Seafood Restaurant at the Farmers Market (huge, huge portions)
+- Flying Biscuit Cafe (excellent biscuits)

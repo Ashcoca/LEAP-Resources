@@ -18,7 +18,7 @@
 
 - [x] Haraz
 - [x] Qamaria Coffee
-- [x] Fount
+- [x] Fount (Pourover is good but really pricey)
 - [ ] Cup of Joe
 - [ ] Drift Coffee
 - [ ] Bean Trader

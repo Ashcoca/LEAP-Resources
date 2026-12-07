@@ -3,7 +3,7 @@
 ## Food
 
 - [ ] Alpaca chicken
-- [ ] Lulu bang bang
+- [x] Lulu bang bang - (bang bang shrimp++, dumplings--)
 - [x] Zaxbys - (zack pack, wings, chicken sammy)
 - [x] Cookout
 - [x] Wok on Fire

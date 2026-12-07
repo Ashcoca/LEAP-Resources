@@ -8,7 +8,7 @@
 - [x] Cookout
 - [x] Wok on Fire
 - [ ] NY Grill n Go
-- [ ] Shwarma Stop
+- [x] Shwarma Stop
 - [x] Chengdu 7
 - [ ] Swag Got (or something like that, it's spicy)
 - [ ] Bangkok 54 (Thai, Chapel Hill)
@@ -18,7 +18,7 @@
 
 - [x] Haraz
 - [x] Qamaria Coffee
-- [ ] Fount
+- [x] Fount
 - [ ] Cup of Joe
 - [ ] Drift Coffee
 - [ ] Bean Trader

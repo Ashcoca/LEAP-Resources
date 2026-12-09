@@ -2,7 +2,7 @@
 Resources for the LEAP cohort
 
 ## Video Editing Tools (for Demos)
-- Open Screen -- MUST BE INSTALLED ON COMPANY LAPTOP
+- [Open Screen](https://getopenscreen.com/) -- Must be installed on company Laptop, cannot screen record inside Neueda VM
 
 ## EXERCISES
 - [Leap Sonar Demo App](https://github.com/Ashcoca/leap-sonar-demo)

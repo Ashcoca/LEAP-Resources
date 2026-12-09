@@ -1,6 +1,9 @@
 # LEAP-Resources
 Resources for the LEAP cohort
 
+## Video Editing Tools (for Demos)
+- Open Screen -- MUST BE INSTALLED ON COMPANY LAPTOP
+
 ## EXERCISES
 - [Leap Sonar Demo App](https://github.com/Ashcoca/leap-sonar-demo)
 - [Run the Exchange Group Activity](./Sprint8-Kafka/Run-the-exchange.md)

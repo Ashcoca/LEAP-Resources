@@ -5,10 +5,10 @@
 - [ ] Alpaca chicken
 - [x] Lulu bang bang - (bang bang shrimp++, dumplings--)
 - [x] Zaxbys - (zack pack, wings, chicken sammy)
-- [x] Cookout
+- [x] Cookout (solid burgers, great hush puppies)
 - [x] Wok on Fire
 - [ ] NY Grill n Go
-- [x] Shwarma Stop
+- [x] Shwarma Stop (only chicken donor, a bit heavy, but tasty)
 - [x] Chengdu 7
 - [ ] Swag Got (or something like that, it's spicy)
 - [ ] Bangkok 54 (Thai, Chapel Hill)
@@ -21,7 +21,7 @@
 - [x] Fount (Pourover is good but really pricey)
 - [ ] Cup of Joe
 - [ ] Drift Coffee
-- [x] Bean Trader(across the street from campus, good coffee)
+- [x] Bean Trader (good coffee, good prices)
 
 ## Ice Cream / Pastries
 - [x] Andias

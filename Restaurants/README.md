@@ -21,7 +21,7 @@
 - [x] Fount (Pourover is good but really pricey)
 - [ ] Cup of Joe
 - [ ] Drift Coffee
-- [ ] Bean Trader
+- [x] Bean Trader(across the street from campus, good coffee)
 
 ## Ice Cream / Pastries
 - [x] Andias

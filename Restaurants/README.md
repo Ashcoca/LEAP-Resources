@@ -35,3 +35,4 @@ Off book visits
 - Sea Level Coffee + Kitchen (heavy food, but great)
 - N.C. Seafood Restaurant at the Farmers Market (huge, huge portions)
 - Flying Biscuit Cafe (excellent biscuits)
+- Superico (very solid mexican food)

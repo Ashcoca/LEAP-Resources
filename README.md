@@ -6,9 +6,7 @@ Resources for the LEAP cohort
 
 ## EXERCISES
 - [Leap Sonar Demo App](https://github.com/Ashcoca/leap-sonar-demo)
-- [Run the Exchange Group Activity](./Sprint8-Kafka/Run-the-exchange.md)
-- [Kafka Machine](https://www.conduktor.io/kafka-machine)
-- [Kafka Is Fun](https://kafkaisfun.dev/simulate)
+
 
 #### Completed
 - [SQL Injection and DB Security](https://01e5b9k72q-8765.hosted.obvious.ai/)
@@ -18,13 +16,15 @@ Resources for the LEAP cohort
 
 ## Kafka
 - [Kafka Visualization](https://softwaremill.com/kafka-visualisation/)
+- [Run the Exchange Group Activity](./Sprint8-Kafka/Run-the-exchange.md)
+- [Kafka Machine](https://www.conduktor.io/kafka-machine)
+- [Kafka Is Fun](https://kafkaisfun.dev/simulate)
 - 
-
 ## Reading
 - [https://javujavichi.medium.com/what-is-domain-centric-architecture-e030e609c401](https://javujavichi.medium.com/what-is-domain-centric-architecture-e030e609c401)
 
 ### Books
-- [The Phoenix Project](https://www.amazon.com/clp/0988262592) - Maybe the best book ever written on DevOps, IT and the complexities of working on a large,  messy project as well as dealing with extreme scope creep. Told like a story and very engaging. Something to keep on your radar and read a few years into your career. You might also check out the Unicorn Project, which is more about a startup and greenfield project, but I expect that the Phoenix Project will resonate 
+- [The Phoenix Project](https://www.amazon.com/clp/0988262592) - Maybe the best book ever written on DevOps, IT and the complexities of working on a large,  messy project as well as dealing with extreme scope creep. Told like a story and very engaging. Something to keep on your radar and read a few years into your career. You might also check out [The Unicorn Project](https://www.amazon.com/Unicorn-Project-Developers-Disruption-Thriving-ebook/dp/B082XJPDBB), which is more about a startup and greenfield project, but I expect that the Phoenix Project will resonate more as you get further and further into your careers.
 
 
 ## Git

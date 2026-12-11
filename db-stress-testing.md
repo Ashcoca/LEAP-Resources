@@ -12,7 +12,7 @@ If the above returns `command not found` then go ahead and install pgbench:
 
 ```bash
 sudo dnf install postgresql-contrib
-``
+```
 
 ## Setup Queries
 

@@ -2,6 +2,18 @@
 
 [pgbench](https://pgbench.com/) comes preinstalled with Postgres
 
+To verify installation:
+
+```bash
+pgbench --version
+```
+
+If the above returns `command not found` then go ahead and install pgbench:
+
+```bash
+sudo dnf install postgresql-contrib
+``
+
 ## Setup Queries
 
 ### write_test.sql (Simulates normal writes):

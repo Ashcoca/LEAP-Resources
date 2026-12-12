@@ -11,8 +11,9 @@
 - [x] Shwarma Stop (only chicken donor, a bit heavy, but tasty)
 - [x] Chengdu 7
 - [ ] Swag Got (or something like that, it's spicy)
-- [ ] Bangkok 54 (Thai, Chapel Hill)
+- [ ] Bangkok 54 (Thai, Chapel Hill) 
 - [ ] Daniels Restaurant (Italian, Apex)
+- [ ] Washington Duke Inn
 
 ## Coffee
 
@@ -36,3 +37,4 @@ Off book visits
 - N.C. Seafood Restaurant at the Farmers Market (huge, huge portions)
 - Flying Biscuit Cafe (excellent biscuits)
 - Superico (very solid mexican food)
+- Taipei 101 (great chinese, lo mein, chongqing chicken, and mapo tofu)

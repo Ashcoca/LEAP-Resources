@@ -196,19 +196,18 @@ private baseUrl = '/api/books';
 > Check your CORS policy in your application
 
 ```
-    public void addCorsMappings(CorsRegistry registry) {
-        registry
-            .addMapping("/api/**")
-            .allowedOrigins("http://localhost:4200")
-            .allowedMethods("GET", "POST", "PATCH", "DELETE");
-    }
-}
+  public void addCorsMappings(CorsRegistry registry) {
+      registry
+          .addMapping("/api/**")
+          .allowedOrigins("http://localhost:4200")
+          .allowedMethods("GET", "POST", "PATCH", "DELETE");
+  }
 ```
 
 You may need to update the `.allowedOrigins`. For now we can set it to `("*")` but we'll need to tighten up security later on to prevent malicious cross site requests in the future (we can fix this by updating the `allowedOrigins` to only allow your frontend).
 
 
-## Migrating to S3
+## Migrating to S3 (Tuesday)
 
 
 ### Step 1: Build the Private Storage (S3)
@@ -325,3 +324,4 @@ Because S3 doesn't know about Angular's client-side routing, refreshing a sub-ro
 > [!Note]
 > When you stop/start your EC2 instance, your public IPv4 address will change, also changing your DNS address. So everytime your EC2 instance goes through a stop/start process you need to update your Cloudfront OAC to point to the new IPv4 DNS address. <br>
 > Consider using an Elastic IP to not have to manaully configure the Cloundfront OAC everytime you stop/start the EC2 instance.
+

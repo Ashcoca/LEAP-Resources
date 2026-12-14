@@ -1,11 +1,18 @@
 # LEAP-Resources
 Resources for the LEAP cohort
 
+## EXERCISES
+
+- [Demo App for Deploying](https://github.com/edwarddim/book-manager/)
+- [Deploying Guide](./Sprint10-AWS/AWS%20Content.md)
+
+**Enrichment**
+
+-[AWS Skill Builder (games)](https://aws.amazon.com/training/digital/immersive-learning/)
+
+
 ## Video Editing Tools (for Demos)
 - [Open Screen](https://getopenscreen.com/) -- Must be installed on company Laptop, cannot screen record inside Neueda VM
-
-## EXERCISES
-- [Leap Sonar Demo App](https://github.com/Ashcoca/leap-sonar-demo)
 
 
 #### Completed
@@ -13,6 +20,9 @@ Resources for the LEAP cohort
 - [Angular Testing Demo and Exercise](https://github.com/Ashcoca/angular-testing-playwright)
 - [RBAC Exercise](https://github.com/Ashcoca/RBAC-Exercise)
 - [Pokemon EDA](https://github.com/Ashcoca/LEAP-Resources/tree/main/Sprint7-Python/pokemon-EDA)
+
+## SonarQube
+- [Leap Sonar Demo App](https://github.com/Ashcoca/leap-sonar-demo)
 
 ## Kafka
 - [Kafka Visualization](https://softwaremill.com/kafka-visualisation/)

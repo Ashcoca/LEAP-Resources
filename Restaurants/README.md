@@ -14,6 +14,7 @@
 - [ ] Bangkok 54 (Thai, Chapel Hill) 
 - [ ] Daniels Restaurant (Italian, Apex)
 - [ ] Washington Duke Inn
+- [x] Farmside Durham (Ash's fave)
 
 ## Coffee
 
@@ -38,3 +39,4 @@ Off book visits
 - Flying Biscuit Cafe (excellent biscuits)
 - Superico (very solid mexican food)
 - Taipei 101 (great chinese, lo mein, chongqing chicken, and mapo tofu)
+- Bojangles (they're not exaggerating when they call their sweet tea legendary)

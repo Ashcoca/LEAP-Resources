@@ -1,0 +1,327 @@
+# AWS Content
+
+## Provision Accounts
+
+1. Sign in using Instructor provided credentials
+
+[https://ashcoca.signin.aws.amazon.com/console](https://ashcoca.signin.aws.amazon.com/console)
+
+**Username:** student
+
+**Password:** On whiteboard
+
+2. We'll intro IAM and how to create users with policies and how to add users to groups. We have created a group - `students` - use that one for now.
+
+3. Create an IAM user for yourself and add the new user (you) to the `students` group.
+
+4. After creating your new user account, click "View User" in the banner. If the banner doesn't appear, go to the list of users and find your newly created user account and click on it to be taken to the user page.
+
+5. Select the **Security Credentials** tab and in the **Console Sign In** block, select **Enable Console Access**
+
+6. Create a new password for yourself that you'll remember!
+
+7. Sign out as student.
+
+8. Use the sign in URL [https://ashcoca.signin.aws.amazon.com/console](https://ashcoca.signin.aws.amazon.com/console) and sign in with your new user account.
+
+
+## Setup CLI
+
+Step 1: Download and configure AWS CLI
+
+
+
+## Naming Conventions
+
+A strong naming convention follows a predictable, delimited pattern. Some AWS services restrict uppercase letters and underscores (such as S3 buckets), sop plan to standardize on **lowercase alphanumeric characters and hyphens**.
+
+### Standard Pattern
+
+`[project]-[environment]-[region]-[resource-type]-[identifier]`
+
+* **Examples:**
+  * `app-prod-use1-vpc-main`
+  * `app-dev-usw2-ec2-backend-01`
+  * `app-staging-use1-s3-static-assets`
+
+### Naming Best Practices
+* **Keep it short:** Many AWS resources have strict character limits (IAM roles cap at 64 characters, load balancers at 32, and S3 buckets at 63 for some reason (if anyone knows why speak up and let me know to be rewarded with a pokemon card).
+* **Use standard abbreviations:** Shorten regions (`use1` for `us-east-1`) and resource types (`sg` for security group, `alb` for application load balancer) to save space.
+* **Avoid mutable data:** Never include IP addresses, team member names, or temporary statuses in resource names, as changing them requires recreating the resource.
+
+---
+
+### Core Tagging Schema
+
+Tags are case-sensitive key-value pairs attached to AWS resources. Standardize on **lowercase keys and values** to prevent duplicate reporting in AWS Cost Explorer.
+
+| Category | Tag Key | Example Values | Purpose |
+| :--- | :--- | :--- | :--- |
+| **Technical** | `environment` | `prod`, `staging`, `dev`, `sandbox` | Separates workloads for automation and access policies. |
+| **Technical** | `application` | `matrix-backend`, `auth-service` | Groups resources belonging to a specific service or product. |
+| **Ownership** | `owner` | `platform-team`, `jane-doe` | Identifies who maintains the resource and receives alerts. |
+| **Financial** | `cost-center` | `cc-4021`, `engineering` | Tracks spend by department or budget code for chargebacks. |
+| **Automation** | `managed-by` | `terraform`, `cloudformation`, `manual` | Prevents accidental manual edits to Infrastructure-as-Code (IaC) assets. |
+
+---
+
+You can read more about Tagging conventions here: [https://docs.aws.amazon.com/tag-editor/latest/userguide/best-practices-and-strats.html](https://docs.aws.amazon.com/tag-editor/latest/userguide/best-practices-and-strats.html)
+
+
+
+
+## Provision EC2
+
+**Provision:** AWS EC2 instance - we'll go through this together so follow along, but the following bullet points are provided for reference.
+
+**Provision:** Ubuntu instance
+
+**Provision:** M6.large or similar (2 vCPUs, 8 GiB RAM)
+
+**Provision:** 100 GB block storage (we may not need all this space, but it is cheap and we don't want to have to bother recreating an instance in the future)
+
+### Concepts
+
+* **Amazon EC2 (Elastic Compute Cloud):** Virtual servers in the cloud that let you rent computing power on demand instead of buying and maintaining physical hardware.
+* **AMI (Amazon Machine Image):** The pre-configured software template used to launch an instance. Choosing **Ubuntu** gives us a standard, widely supported Linux operating system with familiar package management (`apt`).
+* **Instance Type (`m6i.large`):** Defines the virtual hardware specs (CPU, memory, and networking) allocated to the server:
+  * **`m`** = General Purpose family (balanced compute, memory, and networking).
+  * **`6i`** = 6th generation hardware powered by Intel processors (newer generations generally offer better price-to-performance than older ones like `m5`).
+  * **`.large`** = The size tier—in this case, **2 vCPUs and 8 GiB of RAM**, which gives enough headroom for running Docker containers, build tools, or backend services smoothly.
+* **Amazon EBS (Elastic Block Store):** Persistent virtual hard drive storage attached to your EC2 instance. Unlike temporary instance store volumes, EBS data survives instance stops and reboots. Provisioning **100 GB (gp3)** up front avoids running out of disk space from Docker images, logs, or dependencies later—and while EBS volumes can be expanded dynamically, sizing appropriately at launch saves troubleshooting time.
+* **Naming & Tagging:** Remember to apply our standard naming convention (`app-prod-use1-ec2-web-01`) and core tags (`environment`, `application`, `owner`, `cost-center`, `managed-by`) in the **Name and tags** section during launch.
+
+
+## Creating new IAM Role
+
+**IAM Instance Profile:** Create an IAM Role for EC2 named `app-prod-use1-iam-role-secrets-reader` (since we're using the AWS Console, this automatically creates a matching Instance Profile with the same name—this will come in handy later when we dynamically provision resources).
+
+Attach the following inline permissions policy:
+
+```json
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "AllowAppProductionSecretsRead",
+            "Effect": "Allow",
+            "Action": "secretsmanager:GetSecretValue",
+            "Resource": "arn:aws:secretsmanager:*:*:secret:app/production/*"
+        }
+    ]
+}
+```
+
+> Note on "Version": "2012-10-17": Do not change this date to today's date. This value specifies the version of the AWS IAM policy language syntax (last updated on October 17, 2012), not when the policy was written. Changing it will cause AWS to reject the policy as malformed.
+
+## Attaching Role to Instance
+
+Go to Instances => Actions => Security => Modify IAM Role
+
+
+## Connecting to EC2
+
+Go to Instances => Connect
+
+You have the option to use CloudShell here, but we're going to setup your ssh through the terminal, just like we did for our Linux VMs (but these will be way faster).
+
+
+
+1. Find where you saved your keys from earlier
+2. Run this command `chmod 400 "<your-key>.pem"`
+
+> `chmod 400` sets a file's permissions so that only the file's owner can read it, while completely blocking everyone else from reading, editing, or executing it.
+
+3. Connect using: `ssh -i "<your-key>.pem" ubuntu@ec2-54-234-100-73.compute-1.amazonaws.com`
+
+
+## Configuring EC2 With Tools
+
+Run this script in the advanced section.
+
+The purpose of this is to install the necessary tools that we're using in our application, specifically docker, but we're installing maven and java 21 as well in the event that testing/debugging is necessary.
+
+
+```bash
+#!/bin/bash
+apt-get update
+apt-get install -y ca-certificates curl maven openjdk-21-jdk
+install -m 0755 -d /etc/apt/keyrings
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
+chmod a+r /etc/apt/keyrings/docker.asc
+echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu $(. /etc/os-release && echo "$VERSION_CODENAME") stable" | tee /etc/apt/sources.list.d/docker.list > /dev/null
+apt-get update
+apt-get install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+usermod -aG docker ubuntu
+```
+
+If you additionally need `node.js` or other tooling, talk to the instructors and they can help walk you through the installation process.
+
+#### Creating an AMI (Amazon Machine Image)
+
+**Creating an AMI is provided for information purposes ONLY**
+
+After you install these tools on an Amazon EC2 instance, you can (but shouldn't) create an Amazon Machine Image (AMI) from that instance. Creating an AMI makes it easy to provision multiple Amazon EC2 instances with the same tooling.
+
+## Exposing the Frontend
+
+If your application runs on port 4200, it will not be accessible through your AWS public IP by default. To fix this temporarily, add an inbound rule to your EC2 security group allowing traffic on port 4200. A better long-term solution is to map your frontend to port 80 (the default HTTP port) - for example, using Docker port mapping (80:4200) or a reverse proxy like Nginx—so users can visit your public IP without typing `:4200` in the URL.
+
+```
+  frontend:
+    build: ./book-manager-ui
+    depends_on:
+      - backend
+    ports:
+      - "80:80" 
+```
+
+
+### Configuring Endpoints and CORS
+
+You might run into CORS issues and other problems connecting to your backend if you have `localhost` hardcoded in your application.
+
+Instead of writing
+
+```
+private baseUrl = 'http://localhost:8080/api/books';
+```
+
+Try this:
+
+```
+private baseUrl = '/api/books';
+```
+> [!WARNING]
+> Check your CORS policy in your application
+
+```
+    public void addCorsMappings(CorsRegistry registry) {
+        registry
+            .addMapping("/api/**")
+            .allowedOrigins("http://localhost:4200")
+            .allowedMethods("GET", "POST", "PATCH", "DELETE");
+    }
+}
+```
+
+You may need to update the `.allowedOrigins`. For now we can set it to `("*")` but we'll need to tighten up security later on to prevent malicious cross site requests in the future (we can fix this by updating the `allowedOrigins` to only allow your frontend).
+
+
+## Migrating to S3
+
+
+### Step 1: Build the Private Storage (S3)
+
+1. Create a Private S3 Bucket:
+
+	• Create a single S3 bucket for your Client UI (e.g., my-app-client-ui).
+	
+	• Keep "Block all public access" CHECKED (Enabled). Because CloudFront will authenticate using Origin Access Control (OAC), your bucket remains completely locked down from the public internet.
+	
+	• **DO NOT** enable Static Website Hosting on the bucket.
+
+### Step 2: Configure & Build the Angular App
+
+1. Update Environment Variables for Relative API Routing:
+
+	• Because CloudFront serves your site over https://, calling raw http:// EC2 IP addresses directly from Angular triggers browser Mixed Content blocks. Instead, route API traffic through CloudFront using relative paths:
+	
+		• AUTH_API_URL: `/api/auth`
+		• ORDERS_API_URL: `/api/orders`
+		
+2. Compile and Upload the Client UI:
+
+	• Run `ng build` in your Angular project.
+	
+	• Upload the contents inside `dist/<project-name>/browser/` directly to the root of your S3 bucket (`s3://my-app-client-ui/`).
+
+### Step 3: Create the CloudFront Distribution & Origins
+
+1. Create a CloudFront Distribution (Client UI Origin):
+
+	• Open the CloudFront Console and click Create distribution.
+	
+	• Origin type: Select Amazon S3.
+	
+	• Origin (S3 origin): Click Browse S3 (or use the dropdown) and select your bucket (`<bucket-name>.s3.<region>.amazonaws.com`). Leave Origin path blank.
+	
+	• Settings (OAC): Ensure Allow private S3 bucket access to CloudFront - Recommended is checked. This automatically creates an Origin Access Control (OAC) profile and updates your S3 bucket policy upon creation.
+	
+	• Cache & Security Settings: Keep `Use recommended cache` settings tailored to serving S3 content selected, and set Viewer protocol policy to Redirect HTTP to HTTPS.
+	
+	• Complete the wizard and click Create distribution.
+	
+2. Set the Default Root Object:
+
+	• Once created, stay on the General tab and click Edit in the top-right corner of the Settings box.
+	
+	• Scroll down to Default root object - optional, type index.html, and click Save changes.
+
+3. Add Origins 2 - (EC2 Microservices):
+	• (Note: CloudFront requires a domain name rather than a raw IP address for custom origins. Use your EC2 Public DNS name, e.g., `ec2....https://amazonaws.com`)
+	
+	• Go to the Origins tab and click Create origin.
+	
+	• Backend Service Origin: Paste your EC2 Public DNS name, set Protocol to HTTP only, set HTTP port to 8080 (or whatever port your backend runs on), and name it AshIsAwesome-Service-EC2....just kidding, name it Backend-Service-EC2.
+	
+	• Optional Security Tip: In your EC2 Security Group, you can restrict ports 4200 and 8080 to the com.amazonaws.global.cloudfront.origin-facing managed prefix list so users cannot bypass CloudFront
+
+#### Step 3.5: Allow Inbound Traffic to EC2
+
+You'll also need to configure your inbound ports for your EC2 instance to accept traffic from your new s3 hosted frontend.
+
+• Go to the EC2 AWS console, and select your Instance.
+
+• Then select the `Security` tab and select the active security group.
+
+• You'll need to select `edit inbound rules` and add a rule.
+
+Create a rule with the following settings:
+
+• Type: Custom TCP
+
+• Port Range: 4200
+
+• Source Type: Custom
+
+• Source: 0.0.0.0/0
+
+Then give it a name, something descriptive like "Backend_Access" (teehee)
+
+### Step 4: Configure Routing Behaviors
+
+Go to the Behaviors tab in your CloudFront distribution and create the following behaviors (keep Viewer protocol policy set to Redirect HTTP to HTTPS on all of them):
+
+1. API Behavior:
+
+	• Path pattern: `/api/*` (match it to your backend API format, if you don't use the `/api/*` and just have routes like `/orders/*` then use that format.
+	
+	• Origin: Backend-Service-EC2 (Port 8080)
+	
+	• Allowed HTTP methods: GET, HEAD, OPTIONS, PUT, POST, PATCH, DELETE
+	
+	• Cache policy: CachingDisabled
+	
+	• Origin request policy: AllViewer
+	
+	
+### Optional Step 5: Fix Angular Deep-Link Refresh Routing
+
+Because S3 doesn't know about Angular's client-side routing, refreshing a sub-route like `/dashboard` will throw a 403 Access Denied error unless CloudFront falls back to index.html. With a single Angular app, you can configure this directly in Custom error responses:
+
+1. In your CloudFront distribution, go to the Error pages tab and click Create custom error response.
+2. Set HTTP error code to 403: Forbidden.
+3. Select Yes for Customize error response.
+4. Set Response page path to `/index.html` and HTTP response code to `200: OK`.
+5. Click Create custom error response.
+
+### Verification Checklist
+
+• Client UI: Visit `https://<your-cloudfront-domain>.cloudfront.net/` and refresh on a sub-route (like /dashboard) to verify it loads without a 403 error.
+
+• Backend APIs: Open browser DevTools -> Network tab and confirm `/api/*` and `/api/orders/` calls return 200 OK over `https://` with zero CORS or Mixed Content errors.
+
+> [!Note]
+> When you stop/start your EC2 instance, your public IPv4 address will change, also changing your DNS address. So everytime your EC2 instance goes through a stop/start process you need to update your Cloudfront OAC to point to the new IPv4 DNS address. <br>
+> Consider using an Elastic IP to not have to manaully configure the Cloundfront OAC everytime you stop/start the EC2 instance.

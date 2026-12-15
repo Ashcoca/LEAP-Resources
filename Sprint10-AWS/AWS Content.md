@@ -169,7 +169,7 @@ After you install these tools on an Amazon EC2 instance, you can (but shouldn't)
 
 ## Exposing the Frontend
 
-**If** your application runs on port 4200, it will not be accessible through your AWS public IP by default. To fix this temporarily, add an inbound rule to your EC2 security group allowing traffic on port 4200. 
+****If**** your application runs on port 4200, it will not be accessible through your AWS public IP by default. To fix this temporarily, add an inbound rule to your EC2 security group allowing traffic on port 4200. 
 
 A better long-term solution is to map your frontend to port 80 (the default HTTP port) - for example, using Docker port mapping (80:4200). Mapping 80:4200 exposes port 80 on your EC2 instance, meaning external traffic hitting `http://<your-fancy-public-ip>` (which defaults to port 80) will be routed to port 4200 inside your Docker container.
 
@@ -187,7 +187,7 @@ An even better production solution is to put a reverse proxy like Nginx in front
 
 ### Configuring Endpoints and CORS
 
-You might run into CORS issues and other problems connecting to your backend if you have `localhost` hardcoded in your application.
+You ****MAY**** run into CORS issues and other problems connecting to your backend if you have `localhost` hardcoded in your application.
 
 Instead of writing:
 

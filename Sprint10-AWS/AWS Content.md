@@ -39,6 +39,10 @@ A strong naming convention follows a predictable, delimited pattern. Some AWS se
 
 `[project]-[environment]-[region]-[resource-type]-[identifier]`
 
+For the sake of this project and to simplify things, we'll use the following convention:
+
+`[your-name]-[team-name]-[resource-type]-[identifier]`
+
 * **Examples:**
   * `app-prod-use1-vpc-main`
   * `app-dev-usw2-ec2-backend-01`
@@ -165,7 +169,11 @@ After you install these tools on an Amazon EC2 instance, you can (but shouldn't)
 
 ## Exposing the Frontend
 
-If your application runs on port 4200, it will not be accessible through your AWS public IP by default. To fix this temporarily, add an inbound rule to your EC2 security group allowing traffic on port 4200. A better long-term solution is to map your frontend to port 80 (the default HTTP port) - for example, using Docker port mapping (80:4200) or a reverse proxy like Nginx—so users can visit your public IP without typing `:4200` in the URL.
+**If** your application runs on port 4200, it will not be accessible through your AWS public IP by default. To fix this temporarily, add an inbound rule to your EC2 security group allowing traffic on port 4200. 
+
+A better long-term solution is to map your frontend to port 80 (the default HTTP port) - for example, using Docker port mapping (80:4200). Mapping 80:4200 exposes port 80 on your EC2 instance, meaning external traffic hitting `http://<your-fancy-public-ip>` (which defaults to port 80) will be routed to port 4200 inside your Docker container.
+
+An even better production solution is to put a reverse proxy like Nginx in front of your app. Like Docker port mapping (80:4200), it lets users visit your public IP on port 80 without typing :4200 - while also handling HTTPS (SSL), serving static assets faster, and routing /api requests to your backend on the same domain.
 
 ```
   frontend:
@@ -173,7 +181,7 @@ If your application runs on port 4200, it will not be accessible through your AW
     depends_on:
       - backend
     ports:
-      - "80:80" 
+      - "80:4200" # or 80:80 
 ```
 
 
@@ -181,7 +189,7 @@ If your application runs on port 4200, it will not be accessible through your AW
 
 You might run into CORS issues and other problems connecting to your backend if you have `localhost` hardcoded in your application.
 
-Instead of writing
+Instead of writing:
 
 ```
 private baseUrl = 'http://localhost:8080/api/books';
@@ -191,11 +199,13 @@ Try this:
 
 ```
 private baseUrl = '/api/books';
+
 ```
 > [!WARNING]
 > Check your CORS policy in your application
 
 ```
+
   public void addCorsMappings(CorsRegistry registry) {
       registry
           .addMapping("/api/**")
@@ -204,7 +214,7 @@ private baseUrl = '/api/books';
   }
 ```
 
-You may need to update the `.allowedOrigins`. For now we can set it to `("*")` but we'll need to tighten up security later on to prevent malicious cross site requests in the future (we can fix this by updating the `allowedOrigins` to only allow your frontend).
+You may need to update the `.allowedOrigins`. For now we can set it to `("*")` but we'll need to tighten up security later on to prevent malicious cross site requests in the future (we can fix this by updating the `allowedOrigins` to only allow your elastic IP or domain once that is set up).
 
 
 ## Migrating to S3 (Tuesday)
@@ -214,7 +224,7 @@ You may need to update the `.allowedOrigins`. For now we can set it to `("*")` b
 
 1. Create a Private S3 Bucket:
 
-	• Create a single S3 bucket for your Client UI (e.g., my-app-client-ui).
+	• Create a single S3 bucket for your Client UI (`<name>-<team>-<`).
 	
 	• Keep "Block all public access" CHECKED (Enabled). Because CloudFront will authenticate using Origin Access Control (OAC), your bucket remains completely locked down from the public internet.
 	

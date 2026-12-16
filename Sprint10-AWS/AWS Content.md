@@ -313,9 +313,10 @@ Go to the Behaviors tab in your CloudFront distribution and create the following
 	• Cache policy: CachingDisabled
 	
 	• Origin request policy: AllViewer
+
+## Debugging
 	
-	
-### Optional Step 5: Fix Angular Deep-Link Refresh Routing
+### Fix Angular Deep-Link Refresh Routing
 
 Because S3 doesn't know about Angular's client-side routing, refreshing a sub-route like `/dashboard` will throw a 403 Access Denied error unless CloudFront falls back to index.html. With a single Angular app, you can configure this directly in Custom error responses:
 
@@ -325,7 +326,39 @@ Because S3 doesn't know about Angular's client-side routing, refreshing a sub-ro
 4. Set Response page path to `/index.html` and HTTP response code to `200: OK`.
 5. Click Create custom error response.
 
-### Verification Checklist
+### CloudFront S3 Bucket Policy (Fixes 403 Forbidden UI Errors)
+
+```json
+{
+ "Version": "2012-10-17",
+ "Statement": [
+ {
+ "Sid": "AllowCloudFrontProxyRead",
+ "Effect": "Allow",
+ "Principal": {
+ "Service": "cloudfront.amazonaws.com"
+ },
+ "Action": "s3:GetObject",
+ "Resource": "arn:aws:s3:::YOUR-S3-BUCKET-NAME/*",
+ "Condition": {
+ "StringEquals": {
+ "AWS:SourceArn": "arn:aws:cloudfront::YOUR-AWS-ACCOUNT-ID:distribution/YOUR-CLOUDFRONT-DISTRIBUTION-ID"
+ }
+ }
+ }
+ ]
+}
+```
+
+
+> Both of the above are 403 errors. Here's a tip for debugging.
+> 
+> 1. Infrastructure / Edge Layer (often says "Access Denied"). Usually points to an AWS S3 bucket policy, CloudFront Origin Access Control (OAC) misconfiguration, or a Web Application Firewall (WAF) blocking the request before it ever reaches your code.
+> 
+> 2. Application / Server Layer (often says "Forbidden"). Usually points to your backend security configuration (e.g., Spring Security rejecting a role/JWT, missing CORS headers on a preflight/POST request, or Nginx file permissions).
+
+'
+## Verification Checklist
 
 • Client UI: Visit `https://<your-cloudfront-domain>.cloudfront.net/` and refresh on a sub-route (like /dashboard) to verify it loads without a 403 error.
 

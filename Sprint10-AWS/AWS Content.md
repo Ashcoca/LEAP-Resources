@@ -450,14 +450,34 @@ docker run --rm -i -e PGPASSWORD='<master password>' postgres:17 \
   -U bookadmin -d bookmanager --no-owner < bookmanager.dump
 ```
 
-- _Skipping this?_ You can, but your database will have no data or tables. If you have hibernate will automatically create an empty `books` table when the backend restarts. If you don't have hibernate, you'll want to go in and recreate the database:
+**IF YOU HAVE ISSUE** with the above command due to your DB not running, we can still proceed:
 
 ```
-docker run --rm -e PGPASSWORD='<rds-master-password>' postgres:17 \
-  psql -h database-1.cmfosi4ig8ve.us-east-1.rds.amazonaws.com -U bookadmin -d postgres \
-  -c "CREATE DATABASE bookmanager;"
-# Expected output: CREATE DATABASE
+docker volumes ls
+
+# Should list your your_db_pgdata
+
+# If that works, then run the following, but update 
+
+docker run --rm \
+  -v <your-volume-name>:/var/lib/postgresql/data \
+  postgres:17 \
+  bash -c "pg_ctl -D /var/lib/postgresql/data -l /tmp/pg.log start >/dev/null && pg_dump -U <USERNAME> -d <DATABASE> -Fc" > bookmanager.dump
+
+# Verify the dump succeeded (should say "PostgreSQL custom database dump")
+file bookmanager.dump
+
+# Then run the database restore to restore the dump file into your RDS:
+
+docker run --rm -i -e PGPASSWORD='<rds-master-password>' postgres:17 \
+  pg_restore -h database-1.cmfosi4ig8ve.us-east-1.rds.amazonaws.com \
+  -U bookadmin -d bookmanager --no-owner --clean --if-exists < bookmanager.dump
 ```
+
+
+- _Skipping this?_ You can, but your database will have no data or tables. If you have hibernate will automatically create an empty `books` table when the backend restarts. If you don't have hibernate, you'll want to go in and recreate the database:
+
+
 
 ### Pointing the Backend at RDS
 

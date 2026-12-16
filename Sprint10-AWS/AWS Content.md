@@ -368,3 +368,109 @@ Because S3 doesn't know about Angular's client-side routing, refreshing a sub-ro
 > When you stop/start your EC2 instance, your public IPv4 address will change, also changing your DNS address. So everytime your EC2 instance goes through a stop/start process you need to update your Cloudfront OAC to point to the new IPv4 DNS address. <br>
 > Consider using an Elastic IP to not have to manaully configure the Cloundfront OAC everytime you stop/start the EC2 instance.
 
+
+## Migrating to RDS
+
+Data on an EC2 disk is destroyed whenever we terminate an instance. For the book manager app, this means we lose the books we read and want to read! NOOOOO!
+
+Just like when we split out Angular, this step only touches the backend. The frontend and its CloudFront URL will never notice the database changed. RDS is a managed PostgreSQL running in the VPC's **private subnets** — reachable only from inside the VPC, backed up, and independent of the instance's life.
+
+Our data will now survive an accidental termination of our instance (sorry again gang).
+
+> **Naming convention:**  `[name]-[team]-[resource]-[identifier]`. Keep everything lowercase with hyphens.
+
+### Creating a DB Subnet Group
+
+RDS needs at least two subnets in different Availability Zones so a future standby database has somewhere to live.
+
+* Open **RDS → Subnet groups → Create DB subnet group**
+* **Name:** `<name>-<team>-dbsubnet-postgres`
+* **Description:** `Private subnets for [name] [project] RDS`
+* **VPC:** Select your VPC
+* **Availability Zones:** Select the two AZs holding your private subnets (e.g., `us-east-1a` and `us-east-1b`)
+* **Subnets:** Select both private subnets (`10.0.10.0/24` and `10.0.11.0/24`), then click **Create**
+
+### Creating the Database Security Group
+
+Instead of hardcoding an IP address, we let the database trust anything wearing the backend's security group.
+
+* Open **EC2 → Security Groups → Create security group**
+* **Name:** `<name>-<team>-sg-db`
+* **Description:** `Allow PostgreSQL access from backend security group`
+* **VPC:** Select the same VPC
+* **Inbound rules → Add rule:**
+  * **Type:** `PostgreSQL` (Port `5432`)
+  * **Source:** Custom → select `<name>-<team>-sg-backend` from the dropdown
+* Click **Create security group**
+
+### Launching the RDS Instance
+
+* Open **RDS → Databases → Create database**
+* **Engine options:** `PostgreSQL`
+* **Templates:** `Free tier` (or `Dev/Test`)
+* **DB instance identifier:** `<name>-<team>-rds-postgres`
+* **Master username:** `bookadmin`
+* **Credentials management:** Select **Self managed** and enter a strong master password
+* **Instance configuration:** `db.t3.micro` (or `db.t4g.micro`)
+* **Storage:** `20 GiB` (`gp3`)
+* **Connectivity:**
+  * **Compute resource:** Select **Don’t connect to an EC2 compute resource**
+  * **VPC:** Select your VPC
+  * **DB subnet group:** `<name>-<team>-dbsubnet-postgres`
+  * **Public access:** **No** (keeps the database off the public internet)
+  * **VPC security group:** Choose existing → select `<name>-<team>-sg-db` (remove `default`)
+* **Additional configuration → Initial database name:** `bookmanager`
+* Click **Create database** and wait ~5–10 minutes until status is **Available**, then copy the **Endpoint** address
+
+### Migrating Existing Data (Optional)
+
+If you already added books to your local EC2 database and want to keep them, pipe a dump directly into RDS from your EC2 instance:
+
+* SSH into your EC2 instance and run:
+
+```bash
+PGPASSWORD='<local-db-password>' pg_dump -h localhost -U bookuser -d bookmanager --no-owner \
+  | PGPASSWORD='<rds-master-password>' psql -h <rds-endpoint> -U bookadmin -d bookmanager
+```
+
+* *Skipping this?* No problem — Hibernate will automatically create an empty `books` table when the backend restarts.
+
+### Repointing the Backend
+
+* On your EC2 instance, open `/etc/book-manager/env` (`sudo vi /etc/book-manager/env`) and update the database variables to point at RDS:
+
+```bash
+SPRING_DATASOURCE_URL=jdbc:postgresql://<rds-endpoint>:5432/bookmanager
+SPRING_DATASOURCE_USERNAME=bookadmin
+SPRING_DATASOURCE_PASSWORD=<rds-master-password>
+```
+
+* Restart the backend so it picks up the new database:
+
+```bash
+sudo systemctl restart book-manager
+```
+
+### Verifying the Migration
+
+* Open your CloudFront URL in the browser and add a new book (e.g., `"RDS test book"`)
+* Confirm the new book shows up in RDS from your EC2 terminal:
+
+```bash
+PGPASSWORD='<rds-master-password>' psql -h <rds-endpoint> -U bookadmin -d bookmanager \
+  -c "SELECT id, title FROM books;"
+```
+
+* Confirm it is **not** in your old local PostgreSQL (`count` should be `0`):
+
+```bash
+PGPASSWORD='<local-db-password>' psql -h localhost -U bookuser -d bookmanager \
+  -c "SELECT count(*) FROM books WHERE title = 'RDS test book';"
+```
+
+* Keep local PostgreSQL stopped/untouched until Secrets Manager (the next phase) is verified, then disable it (`sudo systemctl disable --now postgresql`).
+
+
+
+
+

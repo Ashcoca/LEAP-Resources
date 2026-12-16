@@ -419,7 +419,7 @@ Instead of hardcoding an IP address, we let the database trust anything wearing 
   * **DB subnet group:** `<name>-<team>-dbsubnet-postgres`
   * **Public access:** **No** (keeps the database off the public internet)
   * **VPC security group:** Choose existing → select `<name>-<team>-sg-db` (remove `default`)
-* **Additional configuration → Initial database name:** `bookmanager`
+* **Additional configuration → Initial database name:**  `bookmanager` (for this demo)
 * Click **Create database** and wait ~5–10 minutes until status is **Available**, then copy the **Endpoint** address
 
 ### Migrating Existing Data (Optional)
@@ -433,7 +433,7 @@ PGPASSWORD='<local-db-password>' pg_dump -h localhost -U bookuser -d bookmanager
   | PGPASSWORD='<rds-master-password>' psql -h <rds-endpoint> -U bookadmin -d bookmanager
 ```
 
-* *Skipping this?* No problem — Hibernate will automatically create an empty `books` table when the backend restarts.
+* *Skipping this?* You can, but your database will have no data or tables. If you have hibernate will automatically create an empty `books` table when the backend restarts.
 
 ### Repointing the Backend
 

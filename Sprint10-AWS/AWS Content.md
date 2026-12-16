@@ -451,20 +451,22 @@ SPRING_DATASOURCE_PASSWORD=<rds-master-password>
 docker compose up --build
 ```
 
+If `docker-compose.yml` still defines a local db service with `depends_on: [db]`, try running `docker compose -f docker-compose.yml up -d --no-deps backend`
+
 ### Verifying the Migration
 
 * Open your CloudFront URL (or EC2) in the browser and add a new book (e.g., `"RDS test book"`)
 * Confirm the new book shows up in RDS from your EC2 terminal:
 
 ```bash
-PGPASSWORD='<rds-master-password>' psql -h <rds-endpoint> -U bookadmin -d bookmanager \
+psql -h <rds-endpoint> -U bookadmin -d bookmanager \
   -c "SELECT id, title FROM books;"
 ```
 
 * Confirm it is **not** in your old local PostgreSQL (`count` should be `0`):
 
 ```bash
-PGPASSWORD='<local-db-password>' psql -h localhost -U bookuser -d bookmanager \
+psql -h localhost -U bookuser -d bookmanager \
   -c "SELECT count(*) FROM books WHERE title = 'RDS test book';"
 ```
 

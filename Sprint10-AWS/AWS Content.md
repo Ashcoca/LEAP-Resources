@@ -435,9 +435,9 @@ PGPASSWORD='<local-db-password>' pg_dump -h localhost -U bookuser -d bookmanager
 
 * *Skipping this?* You can, but your database will have no data or tables. If you have hibernate will automatically create an empty `books` table when the backend restarts.
 
-### Repointing the Backend
+### Pointing the Backend at RDS
 
-* On your EC2 instance, open `/etc/book-manager/env` (`sudo vi /etc/book-manager/env`) and update the database variables to point at RDS:
+* On your EC2 instance update the database variables to point at RDS:
 
 ```bash
 SPRING_DATASOURCE_URL=jdbc:postgresql://<rds-endpoint>:5432/bookmanager
@@ -445,15 +445,15 @@ SPRING_DATASOURCE_USERNAME=bookadmin
 SPRING_DATASOURCE_PASSWORD=<rds-master-password>
 ```
 
-* Restart the backend so it picks up the new database:
+* Restart the docker container so it picks up the new database:
 
 ```bash
-sudo systemctl restart book-manager
+docker compose up --build
 ```
 
 ### Verifying the Migration
 
-* Open your CloudFront URL in the browser and add a new book (e.g., `"RDS test book"`)
+* Open your CloudFront URL (or EC2) in the browser and add a new book (e.g., `"RDS test book"`)
 * Confirm the new book shows up in RDS from your EC2 terminal:
 
 ```bash
@@ -468,7 +468,7 @@ PGPASSWORD='<local-db-password>' psql -h localhost -U bookuser -d bookmanager \
   -c "SELECT count(*) FROM books WHERE title = 'RDS test book';"
 ```
 
-* Keep local PostgreSQL stopped/untouched until Secrets Manager (the next phase) is verified, then disable it (`sudo systemctl disable --now postgresql`).
+* Keep local PostgreSQL stopped/untouched until Secrets Manager (the next step) is verified, then you can safely disable it.
 
 
 

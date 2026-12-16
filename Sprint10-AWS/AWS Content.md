@@ -429,6 +429,14 @@ docker run --rm postgres:17 pg_isready \
   -h app-prod-use1-rds-bookmanager.xxxxxxxxxx.us-east-1.rds.amazonaws.com -p 5432
 ```
 
+Then **delete the `db` service, the backend's `depends_on` block, and the `pgdata` volume declaration** from `docker-compose.ec2.yml`, and:
+
+```
+docker compose -f docker-compose.yml up -d --remove-orphans
+docker compose -f docker-compose.yml logs -f backend
+# expected: HikariPool-1 - Start completed.
+```
+
 ### Migrating Existing Data (Optional)
 
 If you already added books to your local EC2 database and want to keep them, pipe a dump directly into RDS from your EC2 instance:
@@ -448,7 +456,14 @@ docker run --rm -i -e PGPASSWORD='<master password>' postgres:17 \
   -U bookadmin -d bookmanager --no-owner < bookmanager.dump
 ```
 
-* *Skipping this?* You can, but your database will have no data or tables. If you have hibernate will automatically create an empty `books` table when the backend restarts.
+* *Skipping this?* You can, but your database will have no data or tables. If you have hibernate will automatically create an empty `books` table when the backend restarts. If you don't have hibernate, you'll want to go in and recreate the database:
+
+```
+docker run --rm -e PGPASSWORD='<rds-master-password>' postgres:17 \
+  psql -h database-1.cmfosi4ig8ve.us-east-1.rds.amazonaws.com -U bookadmin -d postgres \
+  -c "CREATE DATABASE bookmanager;"
+# Expected output: CREATE DATABASE
+```
 
 ### Pointing the Backend at RDS
 

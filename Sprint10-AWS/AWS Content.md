@@ -437,6 +437,15 @@ docker compose -f docker-compose.yml logs -f backend
 # expected: HikariPool-1 - Start completed.
 ```
 
+Then create our Database inside our new RDS instance:
+
+```
+docker run --rm -e PGPASSWORD='<rds-master-password>' postgres:17 \
+  psql -h database-1.cmfosi4ig8ve.us-east-1.rds.amazonaws.com -U bookadmin -d postgres \
+  -c "CREATE DATABASE bookmanager;"
+# Expected output: CREATE DATABASE
+```
+
 ### Migrating Existing Data (Optional)
 
 If you already added books to your local EC2 database and want to keep them, pipe a dump directly into RDS from your EC2 instance:

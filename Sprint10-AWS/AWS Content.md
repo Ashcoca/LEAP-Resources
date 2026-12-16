@@ -473,6 +473,122 @@ psql -h localhost -U bookuser -d bookmanager \
 * Keep local PostgreSQL stopped/untouched until Secrets Manager (the next step) is verified, then you can safely disable it.
 
 
+## Migrating to Secrets Manager
+
+Instead of hardcoding database passwords or API keys inside `.env` files on your EC2 disk, we consolidate our application secrets inside an isolated **AWS Secrets Manager** vault.
+
+Remember the IAM Role (`app-prod-use1-iam-role-secrets-reader`) you attached to your EC2 instance earlier? Because that role grants `secretsmanager:GetSecretValue` on `arn:aws:secretsmanager:*:*:secret:app/production/*`, your EC2 instance can pull temporary credentials from the Instance Metadata Service (IMDS) and fetch your secrets at runtime—zero AWS access keys stored on disk!
+
+Your application code never changes. Docker Compose still reads environment variables from `.env`; we just use a small fetch script to populate `.env` straight from AWS Secrets Manager.
+
+### Step 1: Provision the Secret in AWS
+
+* Open **Secrets Manager → Store a new secret**
+* **Secret type:** Select **Other type of secret**
+* **Key/value pairs** (or switch to the **Plaintext** tab and paste the JSON below):
+  * `DB_USERNAME` → `bookadmin` *(or your RDS master username)*
+  * `DB_PASSWORD` → `<your-rds-master-password>`
+  * `DB_HOST` → `<your-rds-endpoint>` *(e.g., `database-1.cmfosi4ig8ve.us-east-1.rds.amazonaws.com`)*
+  * `DB_PORT` → `5432`
+  * `DB_NAME` → `bookmanager` *(or your team's database name)*
+  * `GOOGLE_BOOKS_API_KEY` → `<your-google-books-api-key>` *(or your team's external API keys / `JWT_SHARED_SECRET`)*
+
+*(Plaintext JSON equivalent)*:
+
+```json
+{
+  "DB_USERNAME": "bookadmin",
+  "DB_PASSWORD": "<your-rds-master-password>",
+  "DB_HOST": "<your-rds-endpoint>",
+  "DB_PORT": "5432",
+  "DB_NAME": "bookmanager",
+  "GOOGLE_BOOKS_API_KEY": "<your-google-books-api-key>"
+}
+```
+
+* Click **Next**
+* **Secret name:** `app/production/credentials` *(must start with `app/production/` so your IAM role's wildcard policy allows access)*
+* Leave automatic rotation disabled, click **Next**, then **Store**
+
+### Step 2: Install `awscli` and `jq` on Ubuntu EC2
+
+Our initial EC2 setup script installed Docker, Java, and Maven, so we need two lightweight CLI tools on the host to fetch and parse the secret JSON:
+
+* SSH into your Ubuntu EC2 instance (`ssh -i "<your-key>.pem" ubuntu@<ec2-public-dns>`) and run:
+
+```bash
+sudo apt-get update && sudo apt-get install -y awscli jq
+```
+
+* Verify your EC2 IAM role is active (no `aws configure` needed!):
+
+```bash
+aws sts get-caller-identity
+# Expected: returns your Account ID and "assumed-role/app-prod-use1-iam-role-secrets-reader/i-..."
+```
+
+### Step 3: Create the Secret-Fetch Script
+
+Because Docker Compose doesn't read Secrets Manager natively on its own, create a host-side script in your project directory that pulls the vault values and writes a locked-down `.env` file (`chmod 600`) for Compose to inject.
+
+* `cd` into your project folder (where `docker-compose.yml` lives) and create `fetch-secrets.sh`:
+
+```bash
+cat > fetch-secrets.sh <<'EOF'
+#!/bin/bash
+set -euo pipefail
+
+SECRET_ID="app/production/credentials"
+REGION="us-east-1"
+
+# Fetch secret JSON using the EC2 Instance Profile
+SECRET_JSON=$(aws secretsmanager get-secret-value \
+  --region "$REGION" \
+  --secret-id "$SECRET_ID" \
+  --query SecretString \
+  --output text)
+
+DB_USER=$(jq -r '.DB_USERNAME' <<< "$SECRET_JSON")
+DB_PASS=$(jq -r '.DB_PASSWORD' <<< "$SECRET_JSON")
+DB_HOST=$(jq -r '.DB_HOST' <<< "$SECRET_JSON")
+DB_PORT=$(jq -r '.DB_PORT' <<< "$SECRET_JSON")
+DB_NAME=$(jq -r '.DB_NAME' <<< "$SECRET_JSON")
+GB_KEY=$(jq -r '.GOOGLE_BOOKS_API_KEY // empty' <<< "$SECRET_JSON")
+
+# Write .env readable only by ubuntu (chmod 600)
+umask 077
+cat > .env <<ENV
+SPRING_DATASOURCE_URL=jdbc:postgresql://${DB_HOST}:${DB_PORT}/${DB_NAME}
+SPRING_DATASOURCE_USERNAME=${DB_USER}
+SPRING_DATASOURCE_PASSWORD=${DB_PASS}
+GOOGLE_BOOKS_API_KEY=${GB_KEY}
+ENV
+chmod 600 .env
+echo "Secrets fetched and .env updated."
+EOF
+
+chmod 700 fetch-secrets.sh
+```
+
+### Step 4: Fetch Secrets and Restart Docker Compose
+
+* Run the fetch script and recreate your backend container so it loads the new `.env` values:
+
+```bash
+./fetch-secrets.sh
+docker compose -f docker-compose.yml up -d --no-deps backend
+```
+
+*(Note: Whenever you rotate a password or update a value in AWS Secrets Manager, just re-run `./fetch-secrets.sh && docker compose -f docker-compose.yml up -d --no-deps backend` — zero manual file editing!)*
+
+### Verification Checklist
+
+* **Confirm `.env` populated from AWS:** Run `cat .env` on your EC2 instance and verify `SPRING_DATASOURCE_URL`, `SPRING_DATASOURCE_USERNAME`, `SPRING_DATASOURCE_PASSWORD`, and `GOOGLE_BOOKS_API_KEY` match your Secrets Manager values.
+* **Confirm the container received them:** Run `docker compose logs --tail=30 backend` and verify Spring Boot started cleanly with zero database authentication or connection errors.
+* **Confirm end-to-end traffic:** Open your CloudFront URL (`https://<your-cloudfront-domain>.cloudfront.net/`), add or search for a book, and verify the backend reads/writes to RDS normally.
+* **Retire local Postgres (if still running):** Stop and remove any leftover local `db` container (`docker compose stop db && docker compose rm -f db`) so your app relies 100% on RDS.
+
+
 
 
 

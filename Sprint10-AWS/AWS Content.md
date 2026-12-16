@@ -422,6 +422,13 @@ Instead of hardcoding an IP address, we let the database trust anything wearing 
 * **Additional configuration → Initial database name:**  `bookmanager` (for this demo)
 * Click **Create database** and wait ~5–10 minutes until status is **Available**, then copy the **Endpoint** address
 
+### Verify Connection
+
+```bash
+docker run --rm postgres:17 pg_isready \
+  -h app-prod-use1-rds-bookmanager.xxxxxxxxxx.us-east-1.rds.amazonaws.com -p 5432
+```
+
 ### Migrating Existing Data (Optional)
 
 If you already added books to your local EC2 database and want to keep them, pipe a dump directly into RDS from your EC2 instance:

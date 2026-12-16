@@ -436,8 +436,16 @@ If you already added books to your local EC2 database and want to keep them, pip
 * SSH into your EC2 instance and run:
 
 ```bash
-PGPASSWORD='<local-db-password>' pg_dump -h localhost -U bookuser -d bookmanager --no-owner \
-  | PGPASSWORD='<rds-master-password>' psql -h <rds-endpoint> -U bookadmin -d bookmanager
+# dump from the running postgres container (custom format, -Fc)
+cd ~/book-manager
+docker compose -f docker-compose.ec2.yml exec -T db \
+  pg_dump -U bookuser -d bookmanager -Fc > bookmanager.dump
+file bookmanager.dump        # expected: "PostgreSQL custom ... dump"
+
+# restore into RDS, using a throwaway postgres:17 container as the client
+docker run --rm -i -e PGPASSWORD='<master password>' postgres:17 \
+  pg_restore -h app-prod-use1-rds-bookmanager.xxxxxxxxxx.us-east-1.rds.amazonaws.com \
+  -U bookadmin -d bookmanager --no-owner < bookmanager.dump
 ```
 
 * *Skipping this?* You can, but your database will have no data or tables. If you have hibernate will automatically create an empty `books` table when the backend restarts.

@@ -550,7 +550,7 @@ _(Plaintext JSON equivalent)_:
 ```
 
 - Click **Next**
-- **Secret name:** `app/production/credentials` _(must start with `app/production/` so your IAM role's wildcard policy allows access)_
+- **Secret name:** `matrix/production/credentials` _(must start with `matrix/production/` so your IAM role's wildcard policy allows access)_
 - Leave automatic rotation disabled, click **Next**, then **Store**
 
 ### Step 2: Install `awscli` and `jq` on Ubuntu EC2

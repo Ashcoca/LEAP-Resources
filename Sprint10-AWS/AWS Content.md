@@ -526,12 +526,12 @@ Your application code never changes. Docker Compose still reads environment vari
 
 ### Step 1: Provision the Secret in AWS
 
-- Open **Secrets Manager → Store a new secret**
+- Open **Secrets Manager => Store a new secret**
 - **Secret type:** Select **Other type of secret**
 - **Key/value pairs** (or switch to the **Plaintext** tab and paste the JSON below):
   - `DB_USERNAME` → `bookadmin` _(or your RDS master username)_
   - `DB_PASSWORD` → `<your-rds-master-password>`
-  - `DB_HOST` → `<your-rds-endpoint>` _(e.g., `database-1.cmfosi4ig8ve.us-east-1.rds.amazonaws.com`)_
+  - `DB_HOST` → `<your-rds-endpoint>` _(for example: `database-1.cmfosi4ig8ve.us-east-1.rds.amazonaws.com`)_
   - `DB_PORT` → `5432`
   - `DB_NAME` → `bookmanager` _(or your team's database name)_
   - `GOOGLE_BOOKS_API_KEY` → `<your-google-books-api-key>` _(or your team's external API keys / `JWT_SHARED_SECRET`)_
@@ -630,3 +630,73 @@ _(Note: Whenever you rotate a password or update a value in AWS Secrets Manager,
 - **Confirm the container received them:** Run `docker compose logs --tail=30 backend` and verify Spring Boot started cleanly with zero database authentication or connection errors.
 - **Confirm end-to-end traffic:** Open your CloudFront URL (`https://<your-cloudfront-domain>.cloudfront.net/`), add or search for a book, and verify the backend reads/writes to RDS normally.
 - **Retire local Postgres (if still running):** Stop and remove any leftover local `db` container (`docker compose stop db && docker compose rm -f db`) so your app relies 100% on RDS.
+
+
+
+## Setting Up Amazon ECR (Container Registry)
+
+Right now, when we build Docker images on our laptop or on our EC2 instance, those images only exist on that machine's local hard drive. If we want to deploy containers to **Amazon ECS**, scale across multiple servers, or automate deployments with CI/CD, AWS needs a central place to pull our images from.
+
+**Amazon ECR (Elastic Container Registry)** is AWS's fully managed, private Docker image registry—think of it as **Docker Hub inside your own AWS account**, locked down with IAM permissions so only your users and AWS services can push or pull your code.
+
+> **Naming convention:** `[your-name]-[team-name]-ecr-[identifier]`. Keep everything lowercase with hyphens.
+
+### Step 1: Create Your ECR Repositories
+
+You need **one repository per container image** (for example, one for your Spring Boot backend and one for your Angular frontend, if you aren't hosting the UI on S3).
+
+- Open the **Amazon ECR Console => Repositories => Create repository**
+- **Visibility settings:** Keep **Private** selected
+- **Repository name:** `<your-name>-<team-name>-ecr-backend` *(example: `ash-bigdawg-ecr-backend`)*
+- Leave the remaining settings at their defaults and click **Create repository**
+- *(Optional)* Repeat the steps above to create `<your-name>-<team-name>-ecr-frontend` if you are containerizing your frontend for ECS
+- Click into your newly created repository and copy the **URI** at the top—it follows this format:
+
+```text
+<aws-account-id>.dkr.ecr.us-east-1.amazonaws.com/<your-name>-<team-name>-ecr-backend
+```
+
+### Step 2: Authenticate Docker to ECR
+
+Unlike Docker Hub, ECR does not use a static password. Instead, the AWS CLI asks IAM for a temporary authorization token (valid for 12 hours) and pipes it straight into `docker login`.
+
+From the machine where you build your images (your laptop or EC2 instance), run:
+
+```bash
+aws ecr get-login-password --region us-east-1   | docker login --username AWS --password-stdin <aws-account-id>.dkr.ecr.us-east-1.amazonaws.com
+```
+
+*(Expected output: `Login Succeeded`)*
+
+> **💡 MacBook (Apple Silicon M1/M2/M3/M4/M5/M6/MX) Warning:**
+> If you build Docker images on an ARM Mac, Docker builds `linux/arm64` images by default. Standard AWS ECS Fargate tasks and `m6i` EC2 instances run on `x86_64` (`linux/amd64`)—pushing an ARM image will cause your container to crash immediately with `exec format error`. Always include `--platform linux/amd64` when building on a Mac!
+
+### Step 3: Build, Tag, and Push Your Image
+
+Docker uses the image's **tag** to know *which* registry to upload to when you run `docker push`.
+
+1. **Navigate to your backend folder** (where your `Dockerfile` lives (look for the dockerfile not the `docker-compose.yml`):
+
+```bash
+cd app   # or cd backend for Team NFA
+```
+
+2. **Build the image** with your full ECR repository URI as the tag:
+
+```bash
+docker build --platform linux/amd64   -t <aws-account-id>.dkr.ecr.us-east-1.amazonaws.com/<your-name>-<team-name>-ecr-backend:latest .
+```
+
+3. **Push the image to AWS ECR:**
+
+```bash
+docker push <aws-account-id>.dkr.ecr.us-east-1.amazonaws.com/<your-name>-<team-name>-ecr-backend:latest
+```
+
+*(Optional: If you also created a frontend repository, run the same `docker build` and `docker push` commands from your `book-manager-ui` / `frontend` folder using your `-ecr-frontend` URI.)*
+
+### Verification Checklist
+
+- **Check the ECR Console:** Open **Amazon ECR => Repositories => `<your-name>-<team-name>-ecr-backend`** and check that an image tagged `latest` appears with its digest (`sha256:...`) and push timestamp.
+- 
+- **Test pulling the image:** On your EC2 instance (or another machine authenticated to ECR), run `docker pull <ecr-repo-uri>:latest` to confirm AWS serves the image.

@@ -40,3 +40,4 @@ Off book visits
 - Superico (very solid mexican food)
 - Taipei 101 (great chinese, lo mein, chongqing chicken, and mapo tofu)
 - Bojangles (they're not exaggerating when they call their sweet tea legendary)
+- First Watch (still as good as I remember)

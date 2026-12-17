@@ -7,13 +7,13 @@
 - [x] Zaxbys - (zack pack, wings, chicken sammy)
 - [x] Cookout (solid burgers, great hush puppies)
 - [x] Wok on Fire
-- [ ] NY Grill n Go
+- [ ] NY Grill n Go (near Raleigh)
 - [x] Shwarma Stop (only chicken donor, a bit heavy, but tasty)
 - [x] Chengdu 7
 - [ ] Swagat (Indian, super spicy apparently)
 - [ ] Bangkok 54 (Thai, Chapel Hill) 
 - [ ] Daniels Restaurant (Italian, Apex)
-- [ ] Washington Duke Inn
+- [ ] Washington Duke Inn (near duke)
 - [x] Farmside Durham (Ash's fave)
 
 ## Coffee

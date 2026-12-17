@@ -10,7 +10,7 @@
 - [ ] NY Grill n Go
 - [x] Shwarma Stop (only chicken donor, a bit heavy, but tasty)
 - [x] Chengdu 7
-- [ ] Swag Got (or something like that, it's spicy)
+- [ ] Swagat (Indian, super spicy apparently)
 - [ ] Bangkok 54 (Thai, Chapel Hill) 
 - [ ] Daniels Restaurant (Italian, Apex)
 - [ ] Washington Duke Inn
@@ -22,8 +22,8 @@
 - [x] Qamaria Coffee
 - [x] Fount (Pourover is good but really pricey)
 - [ ] Cup of Joe
-- [ ] Drift Coffee
-- [x] Bean Trader (good coffee, good prices)
+- [x] Drift Coffee (Its alright, super close to office)
+- [x] Bean Trader (good coffee, good prices, super close to office)
 
 ## Ice Cream / Pastries
 - [x] Andias
